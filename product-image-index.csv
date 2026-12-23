@@ -1,0 +1,531 @@
+﻿Product ID,Category,Product Code,Product Name,DP Price (INR),SP,RSP,Expected Image Filename
+wellness-product-109,Wellness Product,109,EYEDOC DROP,1128,7.0,7.0,wellness-product-109.jpg
+wellness-product-146,Wellness Product,146,SHUDDH SHILAJIT CAPSULE,1422,8.0,8.0,wellness-product-146.jpg
+wellness-product-154,Wellness Product,154,GASDOC CAPSULE,866,4.0,4.0,wellness-product-154.jpg
+wellness-product-155,Wellness Product,155,KABZDOC GRANULES,150,0.5,0.5,wellness-product-155.jpg
+wellness-product-170,Wellness Product,170,HIIMODOC SYRUP,1232,7.0,7.0,wellness-product-170.jpg
+wellness-product-171,Wellness Product,171,ASTHMDOC SYRUP,1436,8.0,8.0,wellness-product-171.jpg
+wellness-product-172,Wellness Product,172,METAADOC SYRUP,1099,6.0,6.0,wellness-product-172.jpg
+wellness-product-173,Wellness Product,173,RAAKTDOC SYRUP,1469,8.0,8.0,wellness-product-173.jpg
+wellness-product-202,Wellness Product,202,EXE PUNARNAVA KWATH,960,5.0,5.0,wellness-product-202.jpg
+wellness-product-204,Wellness Product,204,ASCLEPIUS CHYAWANPRASH - AVALEHA,365,1.0,1.0,wellness-product-204.jpg
+wellness-product-214,Wellness Product,214,EXE HERBAL TEA,404,2.0,2.0,wellness-product-214.jpg
+wellness-product-215,Wellness Product,215,PRODOC POWDER,568,3.0,3.0,wellness-product-215.jpg
+wellness-product-216,Wellness Product,216,FEVODOC PRAVAHI KWATH,1973,12.0,12.0,wellness-product-216.jpg
+wellness-product-217,Wellness Product,217,COUGHDOC PRAVAHI KWATH,433,2.0,2.0,wellness-product-217.jpg
+wellness-product-218,Wellness Product,218,EXE JC OINT,366,2.0,2.0,wellness-product-218.jpg
+wellness-product-219,Wellness Product,219,EXE VEINDOC OIL,221,1.0,1.0,wellness-product-219.jpg
+wellness-product-223,Wellness Product,223,VIRALDOC PRAVAHI KWATH,599,3.0,3.0,wellness-product-223.jpg
+wellness-product-225,Wellness Product,225,EXE HERBAL MEHANDI POWDER,429,2.0,2.0,wellness-product-225.jpg
+wellness-product-226,Wellness Product,226,AYUSH KWATH POWDER,242,1.0,1.0,wellness-product-226.jpg
+wellness-product-227,Wellness Product,227,PRASS DOC,988,6.0,6.0,wellness-product-227.jpg
+wellness-product-228,Wellness Product,228,EXE WHEAT GRASS POWDER,535,3.0,3.0,wellness-product-228.jpg
+wellness-product-229,Wellness Product,229,EXE GENODOC OINT,215,1.0,1.0,wellness-product-229.jpg
+wellness-product-230,Wellness Product,230,EXE HERBAL HANDWASH,171,0.5,0.5,wellness-product-230.jpg
+wellness-product-231,Wellness Product,231,EXE C COMFORT OIL,96,0.5,0.5,wellness-product-231.jpg
+wellness-product-25,Wellness Product,25,KIDGDOC RAS,685,4.0,4.0,wellness-product-25.jpg
+wellness-product-255,Wellness Product,255,SHUDDH SHILAJIT CAPSULE,1422,8.0,8.0,wellness-product-255.jpg
+wellness-product-256,Wellness Product,256,GASDOC CAPSULE,866,4.0,4.0,wellness-product-256.jpg
+wellness-product-257,Wellness Product,257,KABZDOC GRANULES,150,0.5,0.5,wellness-product-257.jpg
+wellness-product-260,Wellness Product,260,HIIMODOC SYRUP,1232,7.0,7.0,wellness-product-260.jpg
+wellness-product-261,Wellness Product,261,ASTHMDOC SYRUP,1436,8.0,8.0,wellness-product-261.jpg
+wellness-product-262,Wellness Product,262,METAADOC SYRUP,1099,6.0,6.0,wellness-product-262.jpg
+wellness-product-263,Wellness Product,263,RAAKTDOC SYRUP,1469,8.0,8.0,wellness-product-263.jpg
+wellness-product-274,Wellness Product,274,FREE YOU ANION SANITARY PAD(280 MM),159,0.5,0.5,wellness-product-274.jpg
+wellness-product-275,Wellness Product,275,FREE YOU ANION SANITARY PAD(330 MM),169,0.5,0.5,wellness-product-275.jpg
+wellness-product-278,Wellness Product,278,EXE GILOY RAS,436,2.0,2.0,wellness-product-278.jpg
+wellness-product-29,Wellness Product,29,EXE HERBAL TEA,370,2.0,2.0,wellness-product-29.jpg
+wellness-product-30,Wellness Product,30,PRODOC POWDER,568,3.0,3.0,wellness-product-30.jpg
+wellness-product-323,Wellness Product,323,ASCLEPIUS SHUDH SHILAJIT,1640,10.0,10.0,wellness-product-323.jpg
+wellness-product-33,Wellness Product,33,EXE PANCH TULSI OIL,349,2.0,2.0,wellness-product-33.jpg
+wellness-product-35,Wellness Product,35,OBEODOC RAS,2192,15.0,15.0,wellness-product-35.jpg
+wellness-product-36,Wellness Product,36,STONDOC RAS,2163,14.0,14.0,wellness-product-36.jpg
+wellness-product-37,Wellness Product,37,PILODOC RAS,2074,13.0,13.0,wellness-product-37.jpg
+wellness-product-38,Wellness Product,38,THYDOC PRAVAHI KWATH,2101,13.0,13.0,wellness-product-38.jpg
+wellness-product-39,Wellness Product,39,CHLORODOC PRAVAHI KWATH,2089,13.0,13.0,wellness-product-39.jpg
+wellness-product-4,Wellness Product,4,JOINT CURATOR OIL,333,2.0,2.0,wellness-product-4.jpg
+wellness-product-40,Wellness Product,40,ORTHODOC PRAVAHI KWATH,1941,13.0,13.0,wellness-product-40.jpg
+wellness-product-41,Wellness Product,41,THUNDERBLAST RAS,1939,13.0,13.0,wellness-product-41.jpg
+wellness-product-42,Wellness Product,42,CARDIODOC RAS,1945,13.0,13.0,wellness-product-42.jpg
+wellness-product-43,Wellness Product,43,FEVODOC PRAVAHI KWATH,1973,12.0,12.0,wellness-product-43.jpg
+wellness-product-44,Wellness Product,44,IMMUNODOC RAS,1789,12.0,12.0,wellness-product-44.jpg
+wellness-product-45,Wellness Product,45,DIABODOC RAS,1259,8.0,8.0,wellness-product-45.jpg
+wellness-product-46,Wellness Product,46,GYNEDOC RAS,1244,8.0,8.0,wellness-product-46.jpg
+wellness-product-47,Wellness Product,47,LIVODOC RAS,1289,8.0,8.0,wellness-product-47.jpg
+wellness-product-49,Wellness Product,49,EXE ALOEVERA SYRUP,819,5.0,5.0,wellness-product-49.jpg
+wellness-product-52,Wellness Product,52,BRAINDOC PRAVAHI KWATH,1148,7.0,7.0,wellness-product-52.jpg
+wellness-product-53,Wellness Product,53,EXE TRIPHALA PRAVAHI KWATH,387,2.0,2.0,wellness-product-53.jpg
+wellness-product-54,Wellness Product,54,B-TON OINT,578,3.0,3.0,wellness-product-54.jpg
+wellness-product-55,Wellness Product,55,ADIDOC PRAVAHI KWATH,383,2.0,2.0,wellness-product-55.jpg
+wellness-product-56,Wellness Product,56,COUGHDOC PRAVAHI KWATH,433,2.0,2.0,wellness-product-56.jpg
+wellness-product-57,Wellness Product,57,EXE JC OINT,390,2.0,2.0,wellness-product-57.jpg
+wellness-product-58,Wellness Product,58,ALRGYDOC PRAVAHI KWATH,1083,7.0,7.0,wellness-product-58.jpg
+wellness-product-59,Wellness Product,59,EXE VEINDOC OIL,221,1.0,1.0,wellness-product-59.jpg
+wellness-product-668,Wellness Product,668,JOINT CURATOR OIL,333,2.0,2.0,wellness-product-668.jpg
+wellness-product-669,Wellness Product,669,EXE PANCH TULSI OIL,349,2.0,2.0,wellness-product-669.jpg
+wellness-product-80,Wellness Product,80,VIRALDOC PRAVAHI KWATH,599,3.0,3.0,wellness-product-80.jpg
+wellness-product-82,Wellness Product,82,EXE HERBAL MEHANDI POWDER,395,2.0,2.0,wellness-product-82.jpg
+wellness-product-85,Wellness Product,85,AYUSH KWATH POWDER,242,1.0,1.0,wellness-product-85.jpg
+wellness-product-86,Wellness Product,86,PRASS DOC,988,6.0,6.0,wellness-product-86.jpg
+wellness-product-87,Wellness Product,87,EXE WHEAT GRASS POWDER,535,3.0,3.0,wellness-product-87.jpg
+wellness-product-88,Wellness Product,88,EXE GENODOC OINT,198,1.0,1.0,wellness-product-88.jpg
+wellness-product-94,Wellness Product,94,EXE HERBAL HANDWASH,162,0.5,0.5,wellness-product-94.jpg
+wellness-product-97,Wellness Product,97,EXE C COMFORT OIL,96,0.5,0.5,wellness-product-97.jpg
+food-product-112,Food Product,112,SHOTS 30,4484,27.0,27.0,food-product-112.jpg
+food-product-114,Food Product,114,ZINC TABLET,309,2.0,2.0,food-product-114.jpg
+food-product-115,Food Product,115,VITAMIN B12 TABLET,484,3.0,3.0,food-product-115.jpg
+food-product-116,Food Product,116,VITAMIN D2 TABLET,625,4.0,4.0,food-product-116.jpg
+food-product-117,Food Product,117,CALCIUM TABLET,499,3.0,3.0,food-product-117.jpg
+food-product-118,Food Product,118,WOMEN WELLNESS TABLET,1089,7.0,7.0,food-product-118.jpg
+food-product-119,Food Product,119,FENUGREEK EXTRACT CAPSULE-NT,883,5.0,5.0,food-product-119.jpg
+food-product-120,Food Product,120,ARJUN EXTRACT CAPSULE-NT,974,6.0,6.0,food-product-120.jpg
+food-product-121,Food Product,121,BRAHMI EXTRACT CAPSULE-NT,439,2.0,2.0,food-product-121.jpg
+food-product-122,Food Product,122,GREEN TEA EXTRACT CAPSULE,1045,6.0,6.0,food-product-122.jpg
+food-product-123,Food Product,123,NEEM EXTRACT CAPSULE-NT,687,4.0,4.0,food-product-123.jpg
+food-product-124,Food Product,124,TESTOFAST CAPSULE-NT,1935,12.0,12.0,food-product-124.jpg
+food-product-125,Food Product,125,GREEN COFFEE BEAN EXTRACT CAPSULE,932,5.0,5.0,food-product-125.jpg
+food-product-132,Food Product,132,VITAMIN K2 TABLET,549,3.0,3.0,food-product-132.jpg
+food-product-143,Food Product,143,DAYLIFT TABLET,962,6.0,6.0,food-product-143.jpg
+food-product-144,Food Product,144,HORNY GOAT WEED CAPSULE,1199,7.0,7.0,food-product-144.jpg
+food-product-145,Food Product,145,IRON TABLET,531,3.0,3.0,food-product-145.jpg
+food-product-148,Food Product,148,ECO AROGYAM COFFEE,261,1.0,1.0,food-product-148.jpg
+food-product-149,Food Product,149,NATURFIT WAKECHA LEMON LIME FLAVOR,379,2.0,2.0,food-product-149.jpg
+food-product-150,Food Product,150,NATURFIT NATURBIT TABLET-CLOSED,1126,6.0,6.0,food-product-150.jpg
+food-product-151,Food Product,151,NUTRI BLAST PROTEIN POWDER-CLOSED,1979,9.0,9.0,food-product-151.jpg
+food-product-152,Food Product,152,NATURFIT TRIMSHAKE CARDAMOM FLAVOR- CLOSED,2006,10.0,10.0,food-product-152.jpg
+food-product-160,Food Product,160,NATURFIT KIT,5490,27.0,27.0,food-product-160.jpg
+food-product-164,Food Product,164,ECO AROGYAM PLANT PROTEIN POWDER,2478,12.0,12.0,food-product-164.jpg
+food-product-166,Food Product,166,ECO AROGYAM MULTIFLORA HONEY,849,4.0,4.0,food-product-166.jpg
+food-product-167,Food Product,167,CHARGEDOC ENERGY DRINK WATERMELON,1499,8.0,8.0,food-product-167.jpg
+food-product-168,Food Product,168,CHARGEDOC ENERGY DRINK GREEN APPLE,1275,7.0,7.0,food-product-168.jpg
+food-product-169,Food Product,169,ECO AROGYAM PROTEINDOC POWDER,949,5.0,5.0,food-product-169.jpg
+food-product-212,Food Product,212,ECO AROGYAM MULTIFLORA HONEY (NEW),379,1.0,1.0,food-product-212.jpg
+food-product-220,Food Product,220,STEVIADOC DROP,350,2.0,2.0,food-product-220.jpg
+food-product-221,Food Product,221,SPIRADOC CAPSULE-NT,991,6.0,6.0,food-product-221.jpg
+food-product-224,Food Product,224,EXE IMMUNITY DROP,190,1.0,1.0,food-product-224.jpg
+food-product-232,Food Product,232,ECO AROGYAM TEA,151,0.25,0.25,food-product-232.jpg
+food-product-251,Food Product,251,VITAMIN K2 TABLET,534,3.0,3.0,food-product-251.jpg
+food-product-253,Food Product,253,DAYLIFT TABLET,947,6.0,6.0,food-product-253.jpg
+food-product-254,Food Product,254,IRON TABLET,518,3.0,3.0,food-product-254.jpg
+food-product-48,Food Product,48,NONIDOC JUICE,992,6.0,6.0,food-product-48.jpg
+food-product-61,Food Product,61,BERRYDOC JUICE,2027,11.0,11.0,food-product-61.jpg
+food-product-63,Food Product,63,CURCIDOC DROP,727,3.0,3.0,food-product-63.jpg
+food-product-64,Food Product,64,CURCIDOC CAPSULE,909,6.0,6.0,food-product-64.jpg
+food-product-65,Food Product,65,SEABUCKDOC JUICE,1082,7.0,7.0,food-product-65.jpg
+food-product-66,Food Product,66,SLIMDOC POWDER,1383,8.0,8.0,food-product-66.jpg
+food-product-67,Food Product,67,MUSCLEDOC POWDER,4365,25.0,25.0,food-product-67.jpg
+food-product-68,Food Product,68,STEVIADOC DROP,350,2.0,2.0,food-product-68.jpg
+food-product-69,Food Product,69,SPIRADOC CAPSULE-NT,895,6.0,6.0,food-product-69.jpg
+food-product-70,Food Product,70,MORIDOC CAPSULE-NT,889,6.0,6.0,food-product-70.jpg
+food-product-71,Food Product,71,COW C DOC CAPSULE-NT,923,6.0,6.0,food-product-71.jpg
+food-product-72,Food Product,72,OMEGADOC CAPSULE,964,6.0,6.0,food-product-72.jpg
+food-product-73,Food Product,73,VITADOC CAPSULE-NT,1282,8.0,8.0,food-product-73.jpg
+food-product-75,Food Product,75,MASSDOC POWDER,3362,20.0,20.0,food-product-75.jpg
+food-product-76,Food Product,76,FENNELDOC DROP,224,1.0,1.0,food-product-76.jpg
+food-product-77,Food Product,77,HEIGHTDOC POWDER,2805,17.0,17.0,food-product-77.jpg
+food-product-78,Food Product,78,FITDOC POWDER,405,2.0,2.0,food-product-78.jpg
+food-product-79,Food Product,79,DIGIDOC POWDER,199,1.0,1.0,food-product-79.jpg
+food-product-81,Food Product,81,EXE IMMUNITY DROP,190,1.0,1.0,food-product-81.jpg
+food-product-83,Food Product,83,EXE GILOY JUICE,362,2.0,2.0,food-product-83.jpg
+food-product-91,Food Product,91,EXE GOLDEN MILK POWDER,879,5.0,5.0,food-product-91.jpg
+food-product-95,Food Product,95,ASHWAGANDHA TABLET,937,5.0,5.0,food-product-95.jpg
+food-product-96,Food Product,96,GINSENG TABLET,904,5.0,5.0,food-product-96.jpg
+food-product-99,Food Product,99,ECO AROGYAM TEA,124,0.25,0.25,food-product-99.jpg
+home-care-100,Home Care,100,POWER FLUSH TOILET CLEANER,83,0.25,0.25,home-care-100.jpg
+home-care-103,Home Care,103,BATHVEDA GLYCERIN NATURAL OIL BAR,165,0.25,0.25,home-care-103.jpg
+home-care-104,Home Care,104,BATHVEDA BEAUTY CREAM BAR,165,0.25,0.25,home-care-104.jpg
+home-care-105,Home Care,105,BATHVEDA GOAT MILK BAR,275,0.5,0.5,home-care-105.jpg
+home-care-106,Home Care,106,TOSHINE LIQUID WASH,184,0.5,0.5,home-care-106.jpg
+home-care-107,Home Care,107,TOSHINE DETERGENT POWDER,135,0.25,0.25,home-care-107.jpg
+home-care-108,Home Care,108,EASY SWEEP SURFACE CLEANER,89,0.25,0.25,home-care-108.jpg
+home-care-110,Home Care,110,BATHVEDA NEEM TULSI BAR,165,0.25,0.25,home-care-110.jpg
+home-care-141,Home Care,141,TOSHINE WINTERWEAR LIQUID WASH,184,0.25,0.25,home-care-141.jpg
+home-care-158,Home Care,158,TOSHINE DETERGENT BAR,93,0.2,0.2,home-care-158.jpg
+home-care-159,Home Care,159,LIMFRESH DISH WASH BAR,88,0.2,0.2,home-care-159.jpg
+home-care-176,Home Care,176,ROOM FRESHNER(MUSK),219,0.75,0.75,home-care-176.jpg
+home-care-205,Home Care,205,BATHVEDA FRESH LIME BAR,168,0.25,0.25,home-care-205.jpg
+home-care-206,Home Care,206,BATHVEDA MYSORE SANDAL SOAP,187,0.25,0.25,home-care-206.jpg
+home-care-233,Home Care,233,POWER FLUSH TOILET CLEANER,89,0.25,0.25,home-care-233.jpg
+home-care-234,Home Care,234,LIMFRESH LIQUID DISH WASH,95,0.25,0.25,home-care-234.jpg
+home-care-235,Home Care,235,BATHVEDA GLYCERIN NATURAL OIL BAR,165,0.25,0.25,home-care-235.jpg
+home-care-236,Home Care,236,BATHVEDA BEAUTY CREAM BAR,165,0.25,0.25,home-care-236.jpg
+home-care-237,Home Care,237,BATHVEDA GOAT MILK BAR,275,0.5,0.5,home-care-237.jpg
+home-care-238,Home Care,238,TOSHINE LIQUID WASH,193,0.5,0.5,home-care-238.jpg
+home-care-239,Home Care,239,TOSHINE DETERGENT POWDER,141,0.25,0.25,home-care-239.jpg
+home-care-240,Home Care,240,EASY SWEEP SURFACE CLEANER,95,0.25,0.25,home-care-240.jpg
+home-care-241,Home Care,241,BATHVEDA NEEM TULSI BAR,165,0.25,0.25,home-care-241.jpg
+home-care-252,Home Care,252,TOSHINE WINTERWEAR LIQUID WASH,190,0.25,0.25,home-care-252.jpg
+home-care-258,Home Care,258,TOSHINE DETERGENT BAR,93,0.2,0.2,home-care-258.jpg
+home-care-259,Home Care,259,LIMFRESH DISH WASH BAR,92,0.2,0.2,home-care-259.jpg
+home-care-264,Home Care,264,ROOM FRESHNER(MUSK),232,0.75,0.75,home-care-264.jpg
+home-care-661,Home Care,661,BATHVEDA FRESH LIME BAR,168,0.25,0.25,home-care-661.jpg
+home-care-662,Home Care,662,BATHVEDA MYSORE SANDAL SOAP,187,0.25,0.25,home-care-662.jpg
+home-care-663,Home Care,663,LIMFRESH LIQUID DISH WASH,95,0.25,0.25,home-care-663.jpg
+home-care-664,Home Care,664,BATHVEDA GLYCERIN NATURAL OIL BAR,165,0.25,0.25,home-care-664.jpg
+home-care-665,Home Care,665,BATHVEDA BEAUTY CREAM BAR,165,0.25,0.25,home-care-665.jpg
+home-care-666,Home Care,666,TOSHINE DETERGENT POWDER,141,0.25,0.25,home-care-666.jpg
+agriculture-products-126,Agriculture Products,126,VEDIK AGRO PGPR,687,3.0,3.0,agriculture-products-126.jpg
+agriculture-products-128,Agriculture Products,128,VEDIK AGRO AGRO 90,659,2.0,2.0,agriculture-products-128.jpg
+agriculture-products-129,Agriculture Products,129,VEDIK AGRO ECO HARIYALI,1355,6.0,6.0,agriculture-products-129.jpg
+agriculture-products-130,Agriculture Products,130,VEDIK AGRO BHUVITA,662,2.0,2.0,agriculture-products-130.jpg
+oral-care-50,Oral Care,50,DENTODOC CREAM,206,1.0,1.0,oral-care-50.jpg
+oral-care-667,Oral Care,667,DENTODOC CREAM,206,1.0,1.0,oral-care-667.jpg
+veterinary-178,Veterinary,178,VETDOC CALCIUM SUSPENSION,1774,8.0,8.0,veterinary-178.jpg
+veterinary-179,Veterinary,179,VETDOC FAT BOOSTER POWDER,1155,5.0,5.0,veterinary-179.jpg
+apparels-207,Apparels,207,ASCLEPIUS T SHIRT (S),1828,4.0,4.0,apparels-207.jpg
+apparels-208,Apparels,208,ASCLEPIUS T SHIRT (M),1828,4.0,4.0,apparels-208.jpg
+apparels-209,Apparels,209,ASCLEPIUS T SHIRT (L),1828,4.0,4.0,apparels-209.jpg
+apparels-210,Apparels,210,ASCLEPIUS T SHIRT (XL),1828,4.0,4.0,apparels-210.jpg
+apparels-211,Apparels,211,ASCLEPIUS T SHIRT (XXL),1828,4.0,4.0,apparels-211.jpg
+apparels-519,Apparels,519,ASCLEPIUS WOMEN SAREE CRAPE,1499,4.0,4.0,apparels-519.jpg
+apparels-520,Apparels,520,ASCLEPIUS WOMEN SUITS,1499,4.0,4.0,apparels-520.jpg
+apparels-521,Apparels,521,ASCLEPIUS TIE -BLACK,399,1.0,1.0,apparels-521.jpg
+apparels-522,Apparels,522,ASCLEPIUS TIE -PURPLE,399,1.0,1.0,apparels-522.jpg
+apparels-523,Apparels,523,ASCLEPIUS TIE -NAVY BLUE,399,1.0,1.0,apparels-523.jpg
+apparels-524,Apparels,524,ASCLEPIUS TIE -GREY,399,1.0,1.0,apparels-524.jpg
+apparels-525,Apparels,525,ASCLEPIUS TIE -MEHRON,399,1.0,1.0,apparels-525.jpg
+apparels-672,Apparels,672,ASCLEPIUS WOMEN T- SHIRT (XS),1640,4.0,4.0,apparels-672.jpg
+apparels-673,Apparels,673,ASCLEPIUS WOMEN T- SHIRT (S),1640,4.0,4.0,apparels-673.jpg
+apparels-674,Apparels,674,ASCLEPIUS WOMEN T- SHIRT (M),1640,4.0,4.0,apparels-674.jpg
+apparels-675,Apparels,675,ASCLEPIUS WOMEN T- SHIRT (L),1640,4.0,4.0,apparels-675.jpg
+apparels-676,Apparels,676,ASCLEPIUS WOMEN T- SHIRT (XL),1640,4.0,4.0,apparels-676.jpg
+apparels-677,Apparels,677,ASCLEPIUS WOMEN T- SHIRT (XXL),1640,4.0,4.0,apparels-677.jpg
+others-301,Others,301,BACK PACK,1199,3.0,3.0,others-301.jpg
+baby-care-321,Baby Care,321,LITTLE PIE KIDS PROTEIN POWDER,1156,6.0,6.0,baby-care-321.jpg
+baby-care-371,Baby Care,371,LITTLE PIE BABY SHAMPOO,111,0.2,0.2,baby-care-371.jpg
+baby-care-375,Baby Care,375,LITTLE PIE BABY LOTION,175,0.5,0.5,baby-care-375.jpg
+baby-care-478,Baby Care,478,LITTLE PIE SOOTHING BABY GENTLE SOAP,184,0.2,0.2,baby-care-478.jpg
+jeeveda-spices-161,Jeeveda Spices,161,SUPERVO RICE BRAN OIL (2 LTR),465,1.0,1.0,jeeveda-spices-161.jpg
+jeeveda-spices-162,Jeeveda Spices,162,SUPERVO RICE BRAN OIL (5 LTR),1163,2.5,2.5,jeeveda-spices-162.jpg
+jeeveda-spices-180,Jeeveda Spices,180,CHILLI POWDER-100 GM,54,0.1,0.1,jeeveda-spices-180.jpg
+jeeveda-spices-181,Jeeveda Spices,181,CHILLI POWDER- 200 GM,105,0.2,0.2,jeeveda-spices-181.jpg
+jeeveda-spices-182,Jeeveda Spices,182,CHILLI POWDER - 500 GM,256,0.5,0.5,jeeveda-spices-182.jpg
+jeeveda-spices-183,Jeeveda Spices,183,CHILLI POWDER -1 KG,507,1.0,1.0,jeeveda-spices-183.jpg
+jeeveda-spices-184,Jeeveda Spices,184,TURMERIC POWDER -100 GM,38,0.1,0.1,jeeveda-spices-184.jpg
+jeeveda-spices-185,Jeeveda Spices,185,TURMERIC POWDER -200 GM,76,0.2,0.2,jeeveda-spices-185.jpg
+jeeveda-spices-186,Jeeveda Spices,186,TURMERIC POWDER -500 GM,159,0.5,0.5,jeeveda-spices-186.jpg
+jeeveda-spices-187,Jeeveda Spices,187,TURMERIC POWDER -1 KG,299,1.0,1.0,jeeveda-spices-187.jpg
+jeeveda-spices-188,Jeeveda Spices,188,CORIANDER POWDER- 100GM,37,0.1,0.1,jeeveda-spices-188.jpg
+jeeveda-spices-189,Jeeveda Spices,189,CORIANDER POWDER- 200GM,82,0.2,0.2,jeeveda-spices-189.jpg
+jeeveda-spices-190,Jeeveda Spices,190,CORIANDER POWDER- 500GM,177,0.5,0.5,jeeveda-spices-190.jpg
+jeeveda-spices-191,Jeeveda Spices,191,CORIANDER POWDER - 1 KG,378,1.0,1.0,jeeveda-spices-191.jpg
+jeeveda-spices-265,Jeeveda Spices,265,CHILLI POWDER-100 GM,56,0.1,0.1,jeeveda-spices-265.jpg
+jeeveda-spices-266,Jeeveda Spices,266,CHILLI POWDER- 200 GM,109,0.2,0.2,jeeveda-spices-266.jpg
+jeeveda-spices-267,Jeeveda Spices,267,CHILLI POWDER - 500 GM,265,0.5,0.5,jeeveda-spices-267.jpg
+jeeveda-spices-268,Jeeveda Spices,268,TURMERIC POWDER -100 GM,40,0.1,0.1,jeeveda-spices-268.jpg
+jeeveda-spices-269,Jeeveda Spices,269,TURMERIC POWDER -200 GM,79,0.2,0.2,jeeveda-spices-269.jpg
+jeeveda-spices-270,Jeeveda Spices,270,TURMERIC POWDER -500 GM,168,0.5,0.5,jeeveda-spices-270.jpg
+jeeveda-spices-271,Jeeveda Spices,271,CORIANDER POWDER- 100GM,39,0.1,0.1,jeeveda-spices-271.jpg
+jeeveda-spices-272,Jeeveda Spices,272,CORIANDER POWDER- 200GM,86,0.2,0.2,jeeveda-spices-272.jpg
+jeeveda-spices-273,Jeeveda Spices,273,CORIANDER POWDER- 500GM,186,0.5,0.5,jeeveda-spices-273.jpg
+jeeveda-spices-324,Jeeveda Spices,324,JEEVEDA CHHOLE CHANA MASALA,99,0.2,0.2,jeeveda-spices-324.jpg
+jeeveda-spices-325,Jeeveda Spices,325,JEEVEDA CHICKEN MASALA,105,0.1,0.1,jeeveda-spices-325.jpg
+jeeveda-spices-326,Jeeveda Spices,326,JEEVEDA DAL MAKHANI MASALA,115,0.1,0.1,jeeveda-spices-326.jpg
+jeeveda-spices-327,Jeeveda Spices,327,JEEVEDA FISH MASALA,109,0.1,0.1,jeeveda-spices-327.jpg
+jeeveda-spices-328,Jeeveda Spices,328,JEEVEDA GARAM MASALA,119,0.1,0.1,jeeveda-spices-328.jpg
+jeeveda-spices-329,Jeeveda Spices,329,JEEVEDA KITCHEN KING MASALA,99,0.15,0.15,jeeveda-spices-329.jpg
+jeeveda-spices-330,Jeeveda Spices,330,JEEVEDA MUTTON MASALA,119,0.1,0.1,jeeveda-spices-330.jpg
+jeeveda-spices-331,Jeeveda Spices,331,JEEVEDA PAV BHAJI MASALA,99,0.15,0.15,jeeveda-spices-331.jpg
+jeeveda-spices-332,Jeeveda Spices,332,JEEVEDA RAJMA MASALA,99,0.15,0.15,jeeveda-spices-332.jpg
+jeeveda-spices-333,Jeeveda Spices,333,JEEVEDA SHAHI PANEER MASALA,109,0.15,0.15,jeeveda-spices-333.jpg
+jeeveda-spices-334,Jeeveda Spices,334,JEEVEDA SAMBHAR MASALA,89,0.1,0.1,jeeveda-spices-334.jpg
+jeeveda-spices-335,Jeeveda Spices,335,JEEVEDA TANDOORI CHICKEN MASALA,99,0.2,0.2,jeeveda-spices-335.jpg
+jeeveda-spices-337,Jeeveda Spices,337,JEEVEDA CAROM SEEDS – AJWAIN,59,0.15,0.15,jeeveda-spices-337.jpg
+jeeveda-spices-338,Jeeveda Spices,338,JEEVEDA BLACK PEPPER – KALI MIRCHI,99,0.15,0.15,jeeveda-spices-338.jpg
+jeeveda-spices-339,Jeeveda Spices,339,JEEVEDA BLACK CARDAMOM – BADI ELAIC,229,0.2,0.2,jeeveda-spices-339.jpg
+jeeveda-spices-340,Jeeveda Spices,340,JEEVEDA GREEN CARDAMOM CHOTI ELAI,179,0.15,0.15,jeeveda-spices-340.jpg
+jeeveda-spices-341,Jeeveda Spices,341,JEEVEDA CUMIN SEEDS JEERA,89,0.15,0.15,jeeveda-spices-341.jpg
+jeeveda-spices-342,Jeeveda Spices,342,JEEVEDA NIGELLA SEEDS – KALONJI,55,0.15,0.15,jeeveda-spices-342.jpg
+jeeveda-spices-343,Jeeveda Spices,343,JEEVEDA FENUGREEK SEEDS –METHI DANA,49,0.15,0.15,jeeveda-spices-343.jpg
+jeeveda-spices-344,Jeeveda Spices,344,JEEVEDA MUSTARD SEEDS – RAI,39,0.15,0.15,jeeveda-spices-344.jpg
+jeeveda-spices-345,Jeeveda Spices,345,JEEVEDA CLOVE – LAUNG,119,0.15,0.15,jeeveda-spices-345.jpg
+jeeveda-spices-378,Jeeveda Spices,378,JEEVEDA CINNAMON STICKS – DALCHINI,79,0.15,0.15,jeeveda-spices-378.jpg
+jeeveda-spices-379,Jeeveda Spices,379,JEEVEDA BAY LEAF – TEJ PATTA,43,0.15,0.15,jeeveda-spices-379.jpg
+jeeveda-spices-380,Jeeveda Spices,380,FENUGREEK LEAVES – KASOORI METHI,63,0.15,0.15,jeeveda-spices-380.jpg
+jeeveda-spices-480,Jeeveda Spices,480,CHILLI POWDER-100 GM,56,0.1,0.1,jeeveda-spices-480.jpg
+jeeveda-spices-481,Jeeveda Spices,481,CHILLI POWDER- 200 GM,109,0.2,0.2,jeeveda-spices-481.jpg
+jeeveda-spices-482,Jeeveda Spices,482,CHILLI POWDER - 500 GM,265,0.5,0.5,jeeveda-spices-482.jpg
+jeeveda-spices-483,Jeeveda Spices,483,TURMERIC POWDER -100 GM,40,0.1,0.1,jeeveda-spices-483.jpg
+jeeveda-spices-484,Jeeveda Spices,484,TURMERIC POWDER -200 GM,79,0.2,0.2,jeeveda-spices-484.jpg
+jeeveda-spices-485,Jeeveda Spices,485,TURMERIC POWDER -500 GM,168,0.5,0.5,jeeveda-spices-485.jpg
+jeeveda-spices-486,Jeeveda Spices,486,CORIANDER POWDER- 100GM,39,0.1,0.1,jeeveda-spices-486.jpg
+jeeveda-spices-487,Jeeveda Spices,487,CORIANDER POWDER- 200GM,86,0.2,0.2,jeeveda-spices-487.jpg
+jeeveda-spices-488,Jeeveda Spices,488,CORIANDER POWDER- 500GM,186,0.5,0.5,jeeveda-spices-488.jpg
+jeeveda-spices-629,Jeeveda Spices,629,CHILLI POWDER- 200 GM,109,0.2,0.2,jeeveda-spices-629.jpg
+jeeveda-spices-630,Jeeveda Spices,630,TURMERIC POWDER -200 GM,79,0.2,0.2,jeeveda-spices-630.jpg
+sniss-fragrances-276,Sniss Fragrances,276,ORELLA PERFUME,715,3.0,3.0,sniss-fragrances-276.jpg
+sniss-fragrances-277,Sniss Fragrances,277,NEBEL PERFUME,715,3.0,3.0,sniss-fragrances-277.jpg
+sniss-fragrances-302,Sniss Fragrances,302,SNISS REVOQUE,290,1.0,1.0,sniss-fragrances-302.jpg
+sniss-fragrances-303,Sniss Fragrances,303,SNISS LONDON XI,290,1.0,1.0,sniss-fragrances-303.jpg
+sniss-elite-174,Sniss Elite,174,HANDWASH,125,0.25,0.25,sniss-elite-174.jpg
+sniss-elite-175,Sniss Elite,175,HANDWASH REFILLING,277,0.25,0.25,sniss-elite-175.jpg
+sniss-elite-279,Sniss Elite,279,CHARCOAL FACE WASH,299,1.0,1.0,sniss-elite-279.jpg
+sniss-elite-280,Sniss Elite,280,VITAMIN C FACE WASH,255,1.0,1.0,sniss-elite-280.jpg
+sniss-elite-281,Sniss Elite,281,HYDRATING FACE WASH,255,1.0,1.0,sniss-elite-281.jpg
+sniss-elite-282,Sniss Elite,282,ALOEVERA CUCUMBER GEL,265,1.0,1.0,sniss-elite-282.jpg
+sniss-elite-283,Sniss Elite,283,ALOEVERA TURMERIC GEL,265,1.0,1.0,sniss-elite-283.jpg
+sniss-elite-284,Sniss Elite,284,ALOEVERA PINK GEL,265,1.0,1.0,sniss-elite-284.jpg
+sniss-elite-285,Sniss Elite,285,HYALURONIC ACID FACE MOISTURIZER,550,2.0,2.0,sniss-elite-285.jpg
+sniss-elite-286,Sniss Elite,286,24K GOLD FACE MOISTURIZER,550,2.0,2.0,sniss-elite-286.jpg
+sniss-elite-287,Sniss Elite,287,UNDER EYE CREAM,499,2.0,2.0,sniss-elite-287.jpg
+sniss-elite-288,Sniss Elite,288,VITAMIN C FACE TONER,449,2.0,2.0,sniss-elite-288.jpg
+sniss-elite-289,Sniss Elite,289,HYALURONIC ACID WITH SNAIL MU,499,2.0,2.0,sniss-elite-289.jpg
+sniss-elite-290,Sniss Elite,290,VITAMIN C FACE SERUM,535,2.0,2.0,sniss-elite-290.jpg
+sniss-elite-291,Sniss Elite,291,NIACINAMIDE FACE SERUM,499,2.0,2.0,sniss-elite-291.jpg
+sniss-elite-292,Sniss Elite,292,24K GOLD FACE SERUM,549,2.0,2.0,sniss-elite-292.jpg
+sniss-elite-293,Sniss Elite,293,HAIR GROWTH SERUM,499,2.0,2.0,sniss-elite-293.jpg
+sniss-elite-294,Sniss Elite,294,SALICYLIC ACID FACE SHEET MASK,225,1.0,1.0,sniss-elite-294.jpg
+sniss-elite-295,Sniss Elite,295,AHA + BHA FACE SHEET MASK,225,1.0,1.0,sniss-elite-295.jpg
+sniss-elite-296,Sniss Elite,296,KOJIC ACID FACE SHEET MASK,225,1.0,1.0,sniss-elite-296.jpg
+sniss-elite-297,Sniss Elite,297,COLLAGEN + PEPTIDE FACE SHEET,225,1.0,1.0,sniss-elite-297.jpg
+sniss-elite-298,Sniss Elite,298,DE-TAN FACIAL SHEET MASK,225,1.0,1.0,sniss-elite-298.jpg
+sniss-elite-299,Sniss Elite,299,SUNSCREEN SPF50 PA++++ GEL,289,1.0,1.0,sniss-elite-299.jpg
+sniss-elite-300,Sniss Elite,300,LAVENDER SUNSREEN STICKBROAD SPECTURM SPF50 PA++++,549,2.0,2.0,sniss-elite-300.jpg
+sniss-elite-597,Sniss Elite,597,UNDER EYE CREAM,499,2.0,2.0,sniss-elite-597.jpg
+sniss-cosmetic-389,Sniss Cosmetic,389,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW-PURE IVORY,749,3.0,3.0,sniss-cosmetic-389.jpg
+sniss-cosmetic-390,Sniss Cosmetic,390,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW- CREAMY VANILLA,749,3.0,3.0,sniss-cosmetic-390.jpg
+sniss-cosmetic-391,Sniss Cosmetic,391,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW-SOFT BEIGE,749,3.0,3.0,sniss-cosmetic-391.jpg
+sniss-cosmetic-392,Sniss Cosmetic,392,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW-SILK ALMOND,749,3.0,3.0,sniss-cosmetic-392.jpg
+sniss-cosmetic-393,Sniss Cosmetic,393,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW - WARM CHESTNUT,749,3.0,3.0,sniss-cosmetic-393.jpg
+sniss-cosmetic-394,Sniss Cosmetic,394,ULTRA SMOOTH FOUNDATION FOR RADIANT GLOW- CARAMEL GLOW,749,3.0,3.0,sniss-cosmetic-394.jpg
+sniss-cosmetic-395,Sniss Cosmetic,395,PREP-IT PRIMER,949,4.0,4.0,sniss-cosmetic-395.jpg
+sniss-cosmetic-396,Sniss Cosmetic,396,LIFT AND SCULPT CONCEALER- IVORY PLAY,649,3.0,3.0,sniss-cosmetic-396.jpg
+sniss-cosmetic-397,Sniss Cosmetic,397,LIFT AND SCULPT CONCEALER- LIGHT PORCELAIN,649,3.0,3.0,sniss-cosmetic-397.jpg
+sniss-cosmetic-398,Sniss Cosmetic,398,LIFT AND SCULPT CONCEALER- ALMOND FINISH,649,3.0,3.0,sniss-cosmetic-398.jpg
+sniss-cosmetic-399,Sniss Cosmetic,399,LIFT AND SCULPT CONCEALER- CARAMEL BLISS,649,3.0,3.0,sniss-cosmetic-399.jpg
+sniss-cosmetic-400,Sniss Cosmetic,400,LIFT AND SCULPT CONCEALER- VELVET BRONZE,649,3.0,3.0,sniss-cosmetic-400.jpg
+sniss-cosmetic-401,Sniss Cosmetic,401,LIFT AND SCULPT CONCEALER- ROSE BEIGE,649,3.0,3.0,sniss-cosmetic-401.jpg
+sniss-cosmetic-402,Sniss Cosmetic,402,COLOR DREW BLUSH STICK- FLIRTY,399,1.5,1.5,sniss-cosmetic-402.jpg
+sniss-cosmetic-403,Sniss Cosmetic,403,COLOR DREW BLUSH STICK - SASSY,399,1.5,1.5,sniss-cosmetic-403.jpg
+sniss-cosmetic-404,Sniss Cosmetic,404,COLOR DREW BLUSH STICK-CHEEKY,399,1.5,1.5,sniss-cosmetic-404.jpg
+sniss-cosmetic-405,Sniss Cosmetic,405,BLURR LOOSE POWDER - WHITE TOUCH,889,4.0,4.0,sniss-cosmetic-405.jpg
+sniss-cosmetic-406,Sniss Cosmetic,406,BLURR LOOSE POWDER- BANANA PUNCH,889,4.0,4.0,sniss-cosmetic-406.jpg
+sniss-cosmetic-407,Sniss Cosmetic,407,BLURR LOOSE POWDER- POP PINK,889,4.0,4.0,sniss-cosmetic-407.jpg
+sniss-cosmetic-408,Sniss Cosmetic,408,BLURR LOOSE POWDER- TOTAL RADIANCE,889,4.0,4.0,sniss-cosmetic-408.jpg
+sniss-cosmetic-409,Sniss Cosmetic,409,LUMITOUCH COMPACT POWDER - SOFT SAND,699,3.0,3.0,sniss-cosmetic-409.jpg
+sniss-cosmetic-410,Sniss Cosmetic,410,LUMITOUCH COMPACT POWDER - BRIGHT LIGHT,699,3.0,3.0,sniss-cosmetic-410.jpg
+sniss-cosmetic-411,Sniss Cosmetic,411,LUMITOUCH COMPACT POWDER- IVORY TOUCH,699,3.0,3.0,sniss-cosmetic-411.jpg
+sniss-cosmetic-412,Sniss Cosmetic,412,LUMITOUCH COMPACT POWDER- BANANA EDGE,699,3.0,3.0,sniss-cosmetic-412.jpg
+sniss-cosmetic-413,Sniss Cosmetic,413,LUMITOUCH COMPACT POWDER- CAPPUCCINO,699,3.0,3.0,sniss-cosmetic-413.jpg
+sniss-cosmetic-414,Sniss Cosmetic,414,LUMITOUCH COMPACT POWDER RADIANT BEIGE,699,3.0,3.0,sniss-cosmetic-414.jpg
+sniss-cosmetic-415,Sniss Cosmetic,415,POWDER BLUSH- NASTY,649,3.0,3.0,sniss-cosmetic-415.jpg
+sniss-cosmetic-416,Sniss Cosmetic,416,POWDER BLUSH- SEDUCTRESS,649,3.0,3.0,sniss-cosmetic-416.jpg
+sniss-cosmetic-417,Sniss Cosmetic,417,POWDER BLUSH- COY,649,3.0,3.0,sniss-cosmetic-417.jpg
+sniss-cosmetic-418,Sniss Cosmetic,418,POWDER BLUSH- BABE,649,3.0,3.0,sniss-cosmetic-418.jpg
+sniss-cosmetic-419,Sniss Cosmetic,419,DIAMOND BOMB HIGHLIGHTER- ROSEMARY,299,1.0,1.0,sniss-cosmetic-419.jpg
+sniss-cosmetic-420,Sniss Cosmetic,420,DIAMOND BOMB HIGHLIGHTER- SPARKLING CHAMPAGNE,299,1.0,1.0,sniss-cosmetic-420.jpg
+sniss-cosmetic-422,Sniss Cosmetic,422,EYELINER HOLOGRAPHIC- PEACOCK GREEN HALO,199,0.5,0.5,sniss-cosmetic-422.jpg
+sniss-cosmetic-423,Sniss Cosmetic,423,EYELINER HOLOGRAPHIC- AMBRE GREEN FLARE,199,0.5,0.5,sniss-cosmetic-423.jpg
+sniss-cosmetic-424,Sniss Cosmetic,424,EYELINER METTALIC- ROSE GOLD,699,3.0,3.0,sniss-cosmetic-424.jpg
+sniss-cosmetic-425,Sniss Cosmetic,425,EYELINER METTALIC- SILVER,699,3.0,3.0,sniss-cosmetic-425.jpg
+sniss-cosmetic-426,Sniss Cosmetic,426,MATT EYE LINER BLACK,619,3.0,3.0,sniss-cosmetic-426.jpg
+sniss-cosmetic-427,Sniss Cosmetic,427,KAJAL WITH SHARPNER,699,3.0,3.0,sniss-cosmetic-427.jpg
+sniss-cosmetic-428,Sniss Cosmetic,428,KAJAL RETRACTABLE,249,1.0,1.0,sniss-cosmetic-428.jpg
+sniss-cosmetic-429,Sniss Cosmetic,429,FLICK&LIFT MASCARA,499,2.0,2.0,sniss-cosmetic-429.jpg
+sniss-cosmetic-430,Sniss Cosmetic,430,ALL DAY LUXE CREAM LIPSTICK-DUSKY ROSE,499,2.0,2.0,sniss-cosmetic-430.jpg
+sniss-cosmetic-431,Sniss Cosmetic,431,ALL DAY LUXE CREAM LIPSTICK-CORAL TOUCH,499,2.0,2.0,sniss-cosmetic-431.jpg
+sniss-cosmetic-432,Sniss Cosmetic,432,ALL DAY LUXE CREAM LIPSTICK-PINK KISS,499,2.0,2.0,sniss-cosmetic-432.jpg
+sniss-cosmetic-433,Sniss Cosmetic,433,ALL DAY LUXE CREAM LIPSTICK-FLATTE PINK,499,2.0,2.0,sniss-cosmetic-433.jpg
+sniss-cosmetic-434,Sniss Cosmetic,434,ALL DAY LUXE CREAM LIPSTICK-BLUSH PUNCH,499,2.0,2.0,sniss-cosmetic-434.jpg
+sniss-cosmetic-435,Sniss Cosmetic,435,ALL DAY LUXE CREAM LIPSTICK- CHARMING,499,2.0,2.0,sniss-cosmetic-435.jpg
+sniss-cosmetic-436,Sniss Cosmetic,436,ALL DAY LUXE CREAM LIPSTICK- COFFEE LOVE,499,2.0,2.0,sniss-cosmetic-436.jpg
+sniss-cosmetic-437,Sniss Cosmetic,437,ALL DAY LUXE CREAM LIPSTICK- PLUM POP,499,2.0,2.0,sniss-cosmetic-437.jpg
+sniss-cosmetic-438,Sniss Cosmetic,438,ALL DAY LUXE CREAM LIPSTICK- RED CARPET,499,2.0,2.0,sniss-cosmetic-438.jpg
+sniss-cosmetic-439,Sniss Cosmetic,439,ALL DAY LUXE CREAM LIPSTICK- FUDGE,499,2.0,2.0,sniss-cosmetic-439.jpg
+sniss-cosmetic-440,Sniss Cosmetic,440,ALL DAY LUXE CREAM LIPSTICK- SCARLETTE RED,499,2.0,2.0,sniss-cosmetic-440.jpg
+sniss-cosmetic-441,Sniss Cosmetic,441,ALL DAY LUXE CREAM LIPSTICK- FLIRTY,499,2.0,2.0,sniss-cosmetic-441.jpg
+sniss-cosmetic-442,Sniss Cosmetic,442,LUXE MATTE LIQUID LIPSTICK- FINE WINE,369,1.5,1.5,sniss-cosmetic-442.jpg
+sniss-cosmetic-443,Sniss Cosmetic,443,LUXE MATTE LIQUID LIPSTICK- DEEP HUE,369,1.5,1.5,sniss-cosmetic-443.jpg
+sniss-cosmetic-444,Sniss Cosmetic,444,LUXE MATTE LIQUID LIPSTICK- CORAL KISS,369,1.5,1.5,sniss-cosmetic-444.jpg
+sniss-cosmetic-445,Sniss Cosmetic,445,LUXE MATTE LIQUID LIPSTICK- TIPSY,369,1.5,1.5,sniss-cosmetic-445.jpg
+sniss-cosmetic-446,Sniss Cosmetic,446,LUXE MATTE LIQUID LIPSTICK- ROSE PLAY,369,1.5,1.5,sniss-cosmetic-446.jpg
+sniss-cosmetic-447,Sniss Cosmetic,447,LUXE MATTE LIQUID LIPSTICK- CINNAMON,369,1.5,1.5,sniss-cosmetic-447.jpg
+sniss-cosmetic-448,Sniss Cosmetic,448,LUXE MATTE LIQUID LIPSTICK- CARAMEL,369,1.5,1.5,sniss-cosmetic-448.jpg
+sniss-cosmetic-449,Sniss Cosmetic,449,LUXE MATTE LIQUID LIPSTICK- HOT CHICK,369,1.5,1.5,sniss-cosmetic-449.jpg
+sniss-cosmetic-450,Sniss Cosmetic,450,LUXE MATTE LIQUID LIPSTICK- FIERY,369,1.5,1.5,sniss-cosmetic-450.jpg
+sniss-cosmetic-451,Sniss Cosmetic,451,LUXE MATTE LIQUID LIPSTICK- HALEN,369,1.5,1.5,sniss-cosmetic-451.jpg
+sniss-cosmetic-452,Sniss Cosmetic,452,LUXE MATTE LIQUID LIPSTICK- CHOCO DELIGHT,369,1.5,1.5,sniss-cosmetic-452.jpg
+sniss-cosmetic-453,Sniss Cosmetic,453,LUXE MATTE LIQUID LIPSTICK- MAUVE ATTACK,369,1.5,1.5,sniss-cosmetic-453.jpg
+sniss-cosmetic-454,Sniss Cosmetic,454,JUICY LIP BALM- VANILLA,290,1.0,1.0,sniss-cosmetic-454.jpg
+sniss-cosmetic-455,Sniss Cosmetic,455,JUICY LIP BALM- PEACHY,290,1.0,1.0,sniss-cosmetic-455.jpg
+sniss-cosmetic-456,Sniss Cosmetic,456,JUICY LIP BALM- ROSEY,290,1.0,1.0,sniss-cosmetic-456.jpg
+sniss-cosmetic-457,Sniss Cosmetic,457,SKIN TINT LUMINOUS VEIL RADIANT SAND,999,4.0,4.0,sniss-cosmetic-457.jpg
+sniss-cosmetic-458,Sniss Cosmetic,458,SKIN TINT LUMINOUS VEIL- SOFT MAPLE,999,4.0,4.0,sniss-cosmetic-458.jpg
+sniss-cosmetic-459,Sniss Cosmetic,459,SKIN TINT LUMINOUS VEIL MOCHACCINO,999,4.0,4.0,sniss-cosmetic-459.jpg
+sniss-cosmetic-460,Sniss Cosmetic,460,LUXE LIPS DEFINER- BLOSSOM,699,3.0,3.0,sniss-cosmetic-460.jpg
+sniss-cosmetic-461,Sniss Cosmetic,461,LUXE LIPS DEFINER- BERRY FLUSH,699,3.0,3.0,sniss-cosmetic-461.jpg
+sniss-cosmetic-462,Sniss Cosmetic,462,LUXE LIPS DEFINER RUBY RED,699,3.0,3.0,sniss-cosmetic-462.jpg
+sniss-cosmetic-463,Sniss Cosmetic,463,LUXE LIPS DEFINER- BRICK,699,3.0,3.0,sniss-cosmetic-463.jpg
+sniss-cosmetic-464,Sniss Cosmetic,464,LUXE LIPS DEFINER- ROSE BLOOM,699,3.0,3.0,sniss-cosmetic-464.jpg
+sniss-cosmetic-465,Sniss Cosmetic,465,LUXE LIPS DEFINER- PINK PLAY,699,3.0,3.0,sniss-cosmetic-465.jpg
+sniss-cosmetic-466,Sniss Cosmetic,466,STROBE CREAM DEWY GLOW FLAMINGO,999,4.0,4.0,sniss-cosmetic-466.jpg
+sniss-cosmetic-467,Sniss Cosmetic,467,STROBE CREAM DEWY GLOW SWAN,999,4.0,4.0,sniss-cosmetic-467.jpg
+sniss-cosmetic-468,Sniss Cosmetic,468,STROBE CREAM DEWY GLOW GOLDFINCH,999,4.0,4.0,sniss-cosmetic-468.jpg
+sniss-cosmetic-469,Sniss Cosmetic,469,SILK SHEIN LUXE LIP GLOSS- STRAWBERRY FLUSH,279,1.0,1.0,sniss-cosmetic-469.jpg
+sniss-cosmetic-470,Sniss Cosmetic,470,SILK SHEIN LUXE LIP GLOSS SWEET CARAMEL,279,1.0,1.0,sniss-cosmetic-470.jpg
+sniss-cosmetic-471,Sniss Cosmetic,471,SILK SHEIN LUXE LIP GLOSS- BOSS BABE,279,1.0,1.0,sniss-cosmetic-471.jpg
+sniss-cosmetic-472,Sniss Cosmetic,472,SILK SHEIN LUXE LIP GLOSS- LOTUS DRIP,279,1.0,1.0,sniss-cosmetic-472.jpg
+sniss-cosmetic-473,Sniss Cosmetic,473,SILK SHEIN LUXE LIP GLOSS- MAGIC BLOOM,279,1.0,1.0,sniss-cosmetic-473.jpg
+sniss-cosmetic-474,Sniss Cosmetic,474,SINDOOR - MEHROON,101,0.25,0.25,sniss-cosmetic-474.jpg
+sniss-cosmetic-475,Sniss Cosmetic,475,SINDOOR- RED,101,0.25,0.25,sniss-cosmetic-475.jpg
+sniss-cosmetic-476,Sniss Cosmetic,476,MIRROR FINISH CORRECTOR CONCEALER GREEN,449,2.0,2.0,sniss-cosmetic-476.jpg
+sniss-cosmetic-477,Sniss Cosmetic,477,MIRROR FINISH CORRECTOR CONCEALER ORANGE,449,2.0,2.0,sniss-cosmetic-477.jpg
+sniss-cosmetic-540,Sniss Cosmetic,540,ULTRA SMOOTH FOUNDATION FOR RADIANTGLOW-SOFT BEIGE,749,3.0,3.0,sniss-cosmetic-540.jpg
+sniss-cosmetic-541,Sniss Cosmetic,541,ULTRA SMOOTH FOUNDATION FORRADIANTGLOW-SILK ALMOND,749,3.0,3.0,sniss-cosmetic-541.jpg
+sniss-cosmetic-545,Sniss Cosmetic,545,LIFT AND SCULPT CONCEALER- IVORY PLAY,649,3.0,3.0,sniss-cosmetic-545.jpg
+sniss-cosmetic-546,Sniss Cosmetic,546,LIFT AND SCULPT CONCEALER- LIGHT PORCELAIN,649,3.0,3.0,sniss-cosmetic-546.jpg
+sniss-cosmetic-547,Sniss Cosmetic,547,LIFT AND SCULPT CONCEALER- ALMOND FINISH,649,3.0,3.0,sniss-cosmetic-547.jpg
+sniss-cosmetic-548,Sniss Cosmetic,548,LIFT AND SCULPT CONCEALER- CARAMEL BLISS,649,3.0,3.0,sniss-cosmetic-548.jpg
+sniss-cosmetic-549,Sniss Cosmetic,549,LIFT AND SCULPT CONCEALER- VELVET BRONZE,649,3.0,3.0,sniss-cosmetic-549.jpg
+sniss-cosmetic-550,Sniss Cosmetic,550,LIFT AND SCULPT CONCEALER- ROSE BEIGE,649,3.0,3.0,sniss-cosmetic-550.jpg
+sniss-cosmetic-551,Sniss Cosmetic,551,COLOR DREW BLUSH STICK-CHEEKY,399,1.5,1.5,sniss-cosmetic-551.jpg
+sniss-cosmetic-554,Sniss Cosmetic,554,MASCARA,499,2.0,2.0,sniss-cosmetic-554.jpg
+sniss-cosmetic-556,Sniss Cosmetic,556,ALL DAY LUXE CREAM LIPSTICK-CORAL TOUCH,499,2.0,2.0,sniss-cosmetic-556.jpg
+sniss-cosmetic-559,Sniss Cosmetic,559,ALL DAY LUXE CREAM LIPSTICK-BLUSH PUNCH,499,2.0,2.0,sniss-cosmetic-559.jpg
+sniss-cosmetic-560,Sniss Cosmetic,560,ALL DAY LUXE CREAM LIPSTICK- CHARMING,499,2.0,2.0,sniss-cosmetic-560.jpg
+sniss-cosmetic-567,Sniss Cosmetic,567,LUXE MATTE LIQUID LIPSTICK- FINE WINE,369,1.5,1.5,sniss-cosmetic-567.jpg
+sniss-cosmetic-568,Sniss Cosmetic,568,LUXE MATTE LIQUID LIPSTICK- DEEP HUE,369,1.5,1.5,sniss-cosmetic-568.jpg
+sniss-cosmetic-569,Sniss Cosmetic,569,LUXE MATTE LIQUID LIPSTICK- CORAL KISS,369,1.5,1.5,sniss-cosmetic-569.jpg
+sniss-cosmetic-570,Sniss Cosmetic,570,LUXE MATTE LIQUID LIPSTICK- TIPSY,369,1.5,1.5,sniss-cosmetic-570.jpg
+sniss-cosmetic-571,Sniss Cosmetic,571,LUXE MATTE LIQUID LIPSTICK- ROSE PLAY,369,1.5,1.5,sniss-cosmetic-571.jpg
+sniss-cosmetic-572,Sniss Cosmetic,572,LUXE MATTE LIQUID LIPSTICK- CINNAMON,369,1.5,1.5,sniss-cosmetic-572.jpg
+sniss-cosmetic-573,Sniss Cosmetic,573,LUXE MATTE LIQUID LIPSTICK- CARAMEL,369,1.5,1.5,sniss-cosmetic-573.jpg
+sniss-cosmetic-574,Sniss Cosmetic,574,LUXE MATTE LIQUID LIPSTICK- HOT CHICK,369,1.5,1.5,sniss-cosmetic-574.jpg
+sniss-cosmetic-575,Sniss Cosmetic,575,LUXE MATTE LIQUID LIPSTICK- FIERY,369,1.5,1.5,sniss-cosmetic-575.jpg
+sniss-cosmetic-576,Sniss Cosmetic,576,LUXE MATTE LIQUID LIPSTICK- HALEN,369,1.5,1.5,sniss-cosmetic-576.jpg
+sniss-cosmetic-577,Sniss Cosmetic,577,LUXE MATTE LIQUID LIPSTICK- CHOCO DELIGHT,369,1.5,1.5,sniss-cosmetic-577.jpg
+sniss-cosmetic-579,Sniss Cosmetic,579,JUICY LIP BALM- VANILLA,290,1.0,1.0,sniss-cosmetic-579.jpg
+sniss-cosmetic-582,Sniss Cosmetic,582,SKIN TINT LUMINOUS VEIL RADIANT SAND,999,4.0,4.0,sniss-cosmetic-582.jpg
+sniss-cosmetic-584,Sniss Cosmetic,584,SILK SHEIN LUXE LIP GLOSS- BOSS BABE,279,1.0,1.0,sniss-cosmetic-584.jpg
+sniss-cosmetic-585,Sniss Cosmetic,585,MIRROR FINISH CORRECTOR CONCEALER GREEN,449,2.0,2.0,sniss-cosmetic-585.jpg
+sniss-cosmetic-586,Sniss Cosmetic,586,MIRROR FINISH CORRECTOR CONCEALER ORANGE,449,2.0,2.0,sniss-cosmetic-586.jpg
+sniss-cosmetic-588,Sniss Cosmetic,588,LUMITOUCHCOMPACT POWDER BANANA EDGE,699,3.0,3.0,sniss-cosmetic-588.jpg
+sniss-cosmetic-589,Sniss Cosmetic,589,SKIN TINT LUMINOUS VEIL- SOFT MAPLE,999,4.0,4.0,sniss-cosmetic-589.jpg
+sniss-cosmetic-590,Sniss Cosmetic,590,SKIN TINT LUMINOUS VEIL MOCHACCINO,999,4.0,4.0,sniss-cosmetic-590.jpg
+sniss-cosmetic-593,Sniss Cosmetic,593,SINDOOR - MEHROON,101,0.25,0.25,sniss-cosmetic-593.jpg
+sniss-cosmetic-602,Sniss Cosmetic,602,LUMITOUCH COMPACT POWDER - BRIGHT LIGHT,699,3.0,3.0,sniss-cosmetic-602.jpg
+sniss-cosmetic-605,Sniss Cosmetic,605,COLORDREW BLUSH STICK - SASSY,399,1.5,1.5,sniss-cosmetic-605.jpg
+sniss-cosmetic-606,Sniss Cosmetic,606,LUMITOUCH COMPACT POWDER - SOFT SAND,699,3.0,3.0,sniss-cosmetic-606.jpg
+sniss-cosmetic-611,Sniss Cosmetic,611,KAJAL RETRACTABLE,249,1.0,1.0,sniss-cosmetic-611.jpg
+sniss-cosmetic-616,Sniss Cosmetic,616,STROBE CREAM DEWY GLOW FLAMINGO,999,4.0,4.0,sniss-cosmetic-616.jpg
+sniss-cosmetic-617,Sniss Cosmetic,617,STROBE CREAM DEWY GLOW SWAN,999,4.0,4.0,sniss-cosmetic-617.jpg
+sniss-cosmetic-618,Sniss Cosmetic,618,STROBE CREAM DEWY GLOW GOLDFINCH,999,4.0,4.0,sniss-cosmetic-618.jpg
+sniss-cosmetic-632,Sniss Cosmetic,632,BLURR LOOSE POWDER - WHITE TOUCH,889,4.0,4.0,sniss-cosmetic-632.jpg
+sniss-cosmetic-633,Sniss Cosmetic,633,BLURR LOOSE POWDER- BANANA PUNCH,889,4.0,4.0,sniss-cosmetic-633.jpg
+sniss-cosmetic-634,Sniss Cosmetic,634,BLURR LOOSE POWDER- POP PINK,889,4.0,4.0,sniss-cosmetic-634.jpg
+sniss-cosmetic-654,Sniss Cosmetic,654,SINDOOR- RED,101,0.25,0.25,sniss-cosmetic-654.jpg
+sniss-herbal-11,Sniss Herbal,11,HAIRDOC OIL,204,1.0,1.0,sniss-herbal-11.jpg
+sniss-herbal-12,Sniss Herbal,12,HAIR CLEANSER- SHAMPOO,199,1.0,1.0,sniss-herbal-12.jpg
+sniss-herbal-131,Sniss Herbal,131,LIP BALM,31,0.1,0.1,sniss-herbal-131.jpg
+sniss-herbal-133,Sniss Herbal,133,KIWI FRUIT FACE WASH,139,0.5,0.5,sniss-herbal-133.jpg
+sniss-herbal-134,Sniss Herbal,134,STRAWBERRY FACE WASH,140,0.5,0.5,sniss-herbal-134.jpg
+sniss-herbal-135,Sniss Herbal,135,DAY CREAM,231,1.0,1.0,sniss-herbal-135.jpg
+sniss-herbal-136,Sniss Herbal,136,NIGHT CREAM WOMENS,236,1.0,1.0,sniss-herbal-136.jpg
+sniss-herbal-137,Sniss Herbal,137,BODY LOTION,275,1.0,1.0,sniss-herbal-137.jpg
+sniss-herbal-138,Sniss Herbal,138,HAIR REMOVAL CREAM,139,0.5,0.5,sniss-herbal-138.jpg
+sniss-herbal-139,Sniss Herbal,139,V SPLASH,222,1.0,1.0,sniss-herbal-139.jpg
+sniss-herbal-14,Sniss Herbal,14,HERBAL FACE WASH,207,1.0,1.0,sniss-herbal-14.jpg
+sniss-herbal-140,Sniss Herbal,140,ALL DAY GLOW CREAM FOR WOMEN,241,1.0,1.0,sniss-herbal-140.jpg
+sniss-herbal-142,Sniss Herbal,142,MOISTURISING CREAM,159,0.5,0.5,sniss-herbal-142.jpg
+sniss-herbal-147,Sniss Herbal,147,HAIRDOC OIL 200 ML,359,2.0,2.0,sniss-herbal-147.jpg
+sniss-herbal-15,Sniss Herbal,15,ALOEVERA CUCUMBER CREAM,199,1.0,1.0,sniss-herbal-15.jpg
+sniss-herbal-157,Sniss Herbal,157,NIGHT CREAM FOR MEN,248,1.0,1.0,sniss-herbal-157.jpg
+sniss-herbal-16,Sniss Herbal,16,HEAL DOC CREAM,233,1.0,1.0,sniss-herbal-16.jpg
+sniss-herbal-17,Sniss Herbal,17,FACE PACK CREAM,209,1.0,1.0,sniss-herbal-17.jpg
+sniss-herbal-18,Sniss Herbal,18,EXE ALOEVERA SAFFRON OINT GEL,216,1.0,1.0,sniss-herbal-18.jpg
+sniss-herbal-19,Sniss Herbal,19,FACE SCRUB CREAM,209,1.0,1.0,sniss-herbal-19.jpg
+sniss-herbal-346,Sniss Herbal,346,ALOEVERA CUCUMBER CREAM,224,1.0,1.0,sniss-herbal-346.jpg
+sniss-herbal-347,Sniss Herbal,347,FACE SCRUB CREAM,234,1.0,1.0,sniss-herbal-347.jpg
+sniss-herbal-348,Sniss Herbal,348,DAY CREAM,256,1.0,1.0,sniss-herbal-348.jpg
+sniss-herbal-349,Sniss Herbal,349,V SPLASH,222,1.0,1.0,sniss-herbal-349.jpg
+sniss-herbal-350,Sniss Herbal,350,NIGHT CREAM WOMENS,269,1.0,1.0,sniss-herbal-350.jpg
+sniss-herbal-351,Sniss Herbal,351,ALL DAY GLOW CREAM FOR WOMEN,266,1.0,1.0,sniss-herbal-351.jpg
+sniss-herbal-352,Sniss Herbal,352,MOISTURISING CREAM,184,0.5,0.5,sniss-herbal-352.jpg
+sniss-herbal-353,Sniss Herbal,353,HERBAL FACE WASH,239,1.0,1.0,sniss-herbal-353.jpg
+sniss-herbal-354,Sniss Herbal,354,STRAWBERRY FACE WASH,169,0.5,0.5,sniss-herbal-354.jpg
+sniss-herbal-355,Sniss Herbal,355,KIWI FRUIT FACE WASH,175,0.5,0.5,sniss-herbal-355.jpg
+sniss-herbal-356,Sniss Herbal,356,LIP BALM,49,0.1,0.1,sniss-herbal-356.jpg
+sniss-herbal-357,Sniss Herbal,357,BODY LOTION,309,1.0,1.0,sniss-herbal-357.jpg
+sniss-herbal-358,Sniss Herbal,358,ALOEVERA SAFFRON OINT GEL,241,1.0,1.0,sniss-herbal-358.jpg
+sniss-herbal-359,Sniss Herbal,359,HAIR SHINE OINT- CONDITIONER,259,1.0,1.0,sniss-herbal-359.jpg
+sniss-herbal-360,Sniss Herbal,360,FACE PACK CREAM,239,1.0,1.0,sniss-herbal-360.jpg
+sniss-herbal-361,Sniss Herbal,361,HEAL DOC CREAM,233,1.0,1.0,sniss-herbal-361.jpg
+sniss-herbal-362,Sniss Herbal,362,B-TON OINT,578,3.0,3.0,sniss-herbal-362.jpg
+sniss-herbal-363,Sniss Herbal,363,ALMOND OLIVE HAIR OIL,79,0.05,0.05,sniss-herbal-363.jpg
+sniss-herbal-364,Sniss Herbal,364,AMLA HAIR OIL,76,0.05,0.05,sniss-herbal-364.jpg
+sniss-herbal-365,Sniss Herbal,365,AYUCOCO HAIR OIL,75,0.05,0.05,sniss-herbal-365.jpg
+sniss-herbal-366,Sniss Herbal,366,COOL OIL,83,0.05,0.05,sniss-herbal-366.jpg
+sniss-herbal-367,Sniss Herbal,367,DAILY CARE SHAMPOO,79,0.15,0.15,sniss-herbal-367.jpg
+sniss-herbal-368,Sniss Herbal,368,ULTRA SMOOTHING SHAMPOO,88,0.15,0.15,sniss-herbal-368.jpg
+sniss-herbal-369,Sniss Herbal,369,DAMAGE REPAIR SHAMPOO,106,0.15,0.15,sniss-herbal-369.jpg
+sniss-herbal-370,Sniss Herbal,370,ROOT & SHINE SHAMPOO,97,0.15,0.15,sniss-herbal-370.jpg
+sniss-herbal-372,Sniss Herbal,372,PEEL OFF FACE MASK,179,0.5,0.5,sniss-herbal-372.jpg
+sniss-herbal-373,Sniss Herbal,373,ALOEVERA ORANGE SHOWER GEL,229,0.5,0.5,sniss-herbal-373.jpg
+sniss-herbal-374,Sniss Herbal,374,ALOEVERA SHOWER GEL,255,0.5,0.5,sniss-herbal-374.jpg
+sniss-herbal-376,Sniss Herbal,376,ULTRA SMOOTHING SERUM,199,0.5,0.5,sniss-herbal-376.jpg
+sniss-herbal-377,Sniss Herbal,377,TALCUM POWDER,112,0.25,0.25,sniss-herbal-377.jpg
+sniss-herbal-387,Sniss Herbal,387,MOSQUITO REPELLENT CREAM,129,0.25,0.25,sniss-herbal-387.jpg
+sniss-herbal-388,Sniss Herbal,388,SHAVING CREAM FOR MEN,88,0.15,0.15,sniss-herbal-388.jpg
+sniss-herbal-512,Sniss Herbal,512,HAIRDOC OIL,204,1.0,1.0,sniss-herbal-512.jpg
+sniss-herbal-513,Sniss Herbal,513,HAIR CLEANSER- SHAMPOO,199,1.0,1.0,sniss-herbal-513.jpg
+sniss-herbal-514,Sniss Herbal,514,HAIRDOC OIL 200 ML,359,2.0,2.0,sniss-herbal-514.jpg
+sniss-herbal-60,Sniss Herbal,60,HAIR SHINE OINT- CONDITIONER,236,1.0,1.0,sniss-herbal-60.jpg
+sniss-herbal-621,Sniss Herbal,621,ALOEVERA CUCUMBER CREAM,224,1.0,1.0,sniss-herbal-621.jpg
+sniss-herbal-626,Sniss Herbal,626,DAILY CARE SHAMPOO,79,0.15,0.15,sniss-herbal-626.jpg
+sniss-herbal-636,Sniss Herbal,636,KIWI FRUIT FACE WASH,175,0.5,0.5,sniss-herbal-636.jpg
+sniss-herbal-637,Sniss Herbal,637,COOL OIL,83,0.05,0.05,sniss-herbal-637.jpg
+sniss-herbal-657,Sniss Herbal,657,TALCUM POWDER,112,0.25,0.25,sniss-herbal-657.jpg
+sniss-herbal-659,Sniss Herbal,659,ROOT & SHINE SHAMPOO,97,0.15,0.15,sniss-herbal-659.jpg
+wellroot-203,Wellroot,203,SHIITAKE SHAKE (RABDI FALOODA),503,2.0,2.0,wellroot-203.jpg
+wellroot-222,Wellroot,222,MORIDOC CAPSULE-NT,984,6.0,6.0,wellroot-222.jpg
+wellroot-242,Wellroot,242,ZINC TABLET,305,2.0,2.0,wellroot-242.jpg
+wellroot-243,Wellroot,243,VITAMIN B12 TABLET,476,3.0,3.0,wellroot-243.jpg
+wellroot-244,Wellroot,244,VITAMIN D2 TABLET,617,4.0,4.0,wellroot-244.jpg
+wellroot-245,Wellroot,245,CALCIUM TABLET,489,3.0,3.0,wellroot-245.jpg
+wellroot-246,Wellroot,246,WOMEN WELLNESS TABLET,1075,7.0,7.0,wellroot-246.jpg
+wellroot-247,Wellroot,247,FENUGREEK EXTRACT CAPSULE-NT,861,5.0,5.0,wellroot-247.jpg
+wellroot-248,Wellroot,248,ARJUN EXTRACT CAPSULE-NT,957,6.0,6.0,wellroot-248.jpg
+wellroot-249,Wellroot,249,BRAHMI EXTRACT CAPSULE-NT,421,2.0,2.0,wellroot-249.jpg
+wellroot-250,Wellroot,250,NEEM EXTRACT CAPSULE-NT,672,4.0,4.0,wellroot-250.jpg
+wellroot-304,Wellroot,304,CURCIDOC DROP,727,3.0,3.0,wellroot-304.jpg
+wellroot-305,Wellroot,305,CURCIDOC TABLET,1212,6.0,6.0,wellroot-305.jpg
+wellroot-307,Wellroot,307,COW C DOC TABLET,1078,6.0,6.0,wellroot-307.jpg
+wellroot-308,Wellroot,308,MASSDOC POWDER,3558,20.0,20.0,wellroot-308.jpg
+wellroot-309,Wellroot,309,FENNELDOC DROP,224,1.0,1.0,wellroot-309.jpg
+wellroot-310,Wellroot,310,FITDOC POWDER,400,2.0,2.0,wellroot-310.jpg
+wellroot-311,Wellroot,311,DIGIDOC POWDER,213,1.0,1.0,wellroot-311.jpg
+wellroot-312,Wellroot,312,GILOY TABLET,233,1.0,1.0,wellroot-312.jpg
+wellroot-314,Wellroot,314,ASHWAGANDHA TABLET,937,5.0,5.0,wellroot-314.jpg
+wellroot-315,Wellroot,315,GINSENG TABLET,904,5.0,5.0,wellroot-315.jpg
+wellroot-316,Wellroot,316,TESTOFAST TABLET,1948,12.0,12.0,wellroot-316.jpg
+wellroot-318,Wellroot,318,WAKECHA LEMON LIME,400,2.0,2.0,wellroot-318.jpg
+wellroot-320,Wellroot,320,ACTIVE FIBER COMPLEX,1779,9.0,9.0,wellroot-320.jpg
+wellroot-322,Wellroot,322,PROTEINDOC POWDER,1023,5.0,5.0,wellroot-322.jpg
+wellroot-479,Wellroot,479,KESAR ELAICHI MILK MATE,1191,5.0,5.0,wellroot-479.jpg
+wellroot-489,Wellroot,489,NONIDOC JUICE,992,6.0,6.0,wellroot-489.jpg
+wellroot-490,Wellroot,490,BERRYDOC JUICE,2027,11.0,11.0,wellroot-490.jpg
+wellroot-491,Wellroot,491,SEABUCKDOC JUICE,1082,7.0,7.0,wellroot-491.jpg
+wellroot-492,Wellroot,492,OMEGADOC CAPSULE,964,6.0,6.0,wellroot-492.jpg
+wellroot-493,Wellroot,493,VITADOC TABLET,1414,8.0,8.0,wellroot-493.jpg
+wellroot-494,Wellroot,494,HEIGHTDOC POWDER,3114,17.0,17.0,wellroot-494.jpg
+wellroot-495,Wellroot,495,SHOTS MORE,4765,27.0,27.0,wellroot-495.jpg
+wellroot-496,Wellroot,496,STEVIADOC DROP,350,2.0,2.0,wellroot-496.jpg
+wellroot-497,Wellroot,497,SPIRADOC TABLET,991,6.0,6.0,wellroot-497.jpg
+wellroot-498,Wellroot,498,MORIDOC TABLET,984,6.0,6.0,wellroot-498.jpg
+wellroot-499,Wellroot,499,EXE IMMUNITY DROP,190,1.0,1.0,wellroot-499.jpg
+wellroot-500,Wellroot,500,ZINC TABLET,305,2.0,2.0,wellroot-500.jpg
+wellroot-501,Wellroot,501,VITAMIN B12 TABLET,476,3.0,3.0,wellroot-501.jpg
+wellroot-502,Wellroot,502,VITAMIN D2 TABLET,617,4.0,4.0,wellroot-502.jpg
+wellroot-503,Wellroot,503,CALCIUM TABLET,489,3.0,3.0,wellroot-503.jpg
+wellroot-504,Wellroot,504,WOMEN WELLNESS TABLET,1075,7.0,7.0,wellroot-504.jpg
+wellroot-505,Wellroot,505,FENUGREEK EXTRACT TABLET,861,5.0,5.0,wellroot-505.jpg
+wellroot-506,Wellroot,506,ARJUN EXTRACT TABLET,957,6.0,6.0,wellroot-506.jpg
+wellroot-507,Wellroot,507,BRAHMI EXTRACT TABLET,421,2.0,2.0,wellroot-507.jpg
+wellroot-508,Wellroot,508,NEEM EXTRACT TABLET,672,4.0,4.0,wellroot-508.jpg
+wellroot-509,Wellroot,509,VITAMIN K2 TABLET,534,3.0,3.0,wellroot-509.jpg
+wellroot-510,Wellroot,510,DAYLIFT TABLET,947,6.0,6.0,wellroot-510.jpg
+wellroot-511,Wellroot,511,IRON TABLET,518,3.0,3.0,wellroot-511.jpg
+wellroot-515,Wellroot,515,SLIMDOC POWDER RICH CHOCLATE FLAVOR,1690,8.0,8.0,wellroot-515.jpg
+wellroot-516,Wellroot,516,SLIMDOC POWDER-REAL MANGO FLAVOR,1690,8.0,8.0,wellroot-516.jpg
+wellroot-517,Wellroot,517,SLIMDOC POWDER-JUICY STRAWBERRY FLAVOR,1690,8.0,8.0,wellroot-517.jpg
+wellroot-518,Wellroot,518,SLIMDOC POWDER- CREAMY BANANA FLAVOR,1690,8.0,8.0,wellroot-518.jpg
