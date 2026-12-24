@@ -5094,17 +5094,6 @@ window.PRODUCTS = [
     image: "images/wellroot-244.jpg",
   },
   {
-    id: "wellroot-245",
-    category: "Wellroot",
-    code: "245",
-    name: "CALCIUM TABLET",
-    dp: 489,
-    sp: 3.0,
-    description: 3.0,
-    sourcePage: 21,
-    image: "images/wellroot-245.jpg",
-  },
-  {
     id: "wellroot-246",
     category: "Wellroot",
     code: "246",
