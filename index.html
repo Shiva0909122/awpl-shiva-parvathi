@@ -1,138 +1,586 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#082b20">
-  <meta name="description" content="Shop wellness, nutrition, personal care, home care, food and lifestyle products at Shiva Parvathi Ayurveda Centre, Nizamabad. Enquire and order through WhatsApp.">
-  <meta name="author" content="Shivarth Dronachary">
-  <title>Shiva Parvathi Ayurveda Centre | Wellness & Everyday Essentials</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="loader" id="loader"><div class="loader-mark">SP</div><b>SHIVA PARVATHI</b><span>AYURVEDA CENTRE</span></div>
-
-  <div class="announcement-bar"><span>✦</span> ONLINE PRODUCT ENQUIRIES & NEARBY-AREA SHIPPING <span>✦</span></div>
-  <nav class="navbar">
-    <a class="brand" href="#home" aria-label="Shiva Parvathi Ayurveda Centre home">
-      <span class="brand-mark">SP</span>
-      <span class="brand-copy"><strong>SHIVA PARVATHI</strong><small>AYURVEDA CENTRE</small></span>
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
-    <div class="nav-links" id="navLinks">
-      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#082b20" />
+    <meta
+      name="description"
+      content="Shop wellness, nutrition, personal care, home care, food and lifestyle products at Shiva Parvathi Ayurveda Centre, Nizamabad. Enquire and order through WhatsApp."
+    />
+    <meta name="author" content="Shivarth Dronachary" />
+    <title>
+      Shiva Parvathi Ayurveda Centre | Wellness & Everyday Essentials
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-mark">SP</div>
+      <b>SHIVA PARVATHI</b><span>AYURVEDA CENTRE</span>
     </div>
-    <button class="cart-nav" id="openCart" aria-label="Open shopping cart"><span>Bag</span><b id="cartCount">0</b></button>
-  </nav>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-grain"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-      <div class="hero-copy">
-        <span class="eyebrow"><i></i> WELLNESS • KNOWLEDGE • SERVICE <i></i></span>
-        <div class="hero-monogram">SP</div>
-        <h1>SHIVA PARVATHI<span>AYURVEDA CENTRE</span></h1>
-        <div class="hero-rule"><b></b> ✦ <b></b></div>
-        <p class="hero-association">AN INDEPENDENT BUSINESS ASSOCIATED WITH AWPL</p>
-        <p class="hero-intro">A considered collection of wellness, nutrition, personal care and everyday essentials. Discover products, explore the catalogue and order with personal assistance.</p>
-        <div class="launch-box" id="launchBox">
-          <span class="launch-label">GRAND DIGITAL INAUGURATION</span>
-          <div class="launch-date">01 <i>•</i> 01 <i>•</i> 2027</div>
-          <p>New Year. New Beginning. New Wellness Journey.</p>
-          <div class="countdown" id="countdown"></div>
-          <div class="launch-status" id="launchStatus"></div>
+    <div class="announcement-bar">
+      <span>✦</span> ONLINE PRODUCT ENQUIRIES & NEARBY-AREA SHIPPING
+      <span>✦</span>
+    </div>
+    <nav class="navbar">
+      <a
+        class="brand"
+        href="#home"
+        aria-label="Shiva Parvathi Ayurveda Centre home"
+      >
+        <span class="brand-mark">SP</span>
+        <span class="brand-copy"
+          ><strong>SHIVA PARVATHI</strong><small>AYURVEDA CENTRE</small></span
+        >
+      </a>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <i></i><i></i><i></i>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#shop">Shop</a
+        ><a href="#categories">Categories</a><a href="#about">Our Story</a>
+        <a href="#experiences">Customer Experiences</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="cart-nav" id="openCart" aria-label="Open shopping cart">
+        <span>Bag</span><b id="cartCount">0</b>
+      </button>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-grain"></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-copy">
+          <span class="eyebrow"
+            ><i></i> WELLNESS • KNOWLEDGE • SERVICE <i></i
+          ></span>
+          <div class="hero-monogram">SP</div>
+          <h1>SHIVA PARVATHI<span>AYURVEDA CENTRE</span></h1>
+          <div class="hero-rule"><b></b> ✦ <b></b></div>
+          <p class="hero-association">
+            AN INDEPENDENT BUSINESS ASSOCIATED WITH AWPL
+          </p>
+          <p class="hero-intro">
+            A considered collection of wellness, nutrition, personal care and
+            everyday essentials. Discover products, explore the catalogue and
+            order with personal assistance.
+          </p>
+          <div class="launch-box" id="launchBox">
+            <span class="launch-label">GRAND DIGITAL INAUGURATION</span>
+            <div class="launch-date">01 <i>•</i> 01 <i>•</i> 2027</div>
+            <p>New Year. New Beginning. New Wellness Journey.</p>
+            <div class="countdown" id="countdown"></div>
+            <div class="launch-status" id="launchStatus"></div>
+          </div>
+          <div class="ribbon-area" id="ribbonArea">
+            <span class="ribbon-invite">YOU ARE INVITED</span>
+            <h2>Be part of our grand opening</h2>
+            <div class="ribbon-stage" id="ribbonStage">
+              <div class="ribbon-piece ribbon-left"></div>
+              <div class="ribbon-piece ribbon-right"></div>
+              <span>GRAND OPENING</span>
+            </div>
+            <button class="ribbon-btn" id="cutBtn">✂ CUT THE RIBBON</button>
+            <p class="ribbon-note" id="ribbonNote">
+              Celebrate this special beginning with us.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#shop"
+              >EXPLORE THE CATALOGUE <span>↗</span></a
+            ><a class="btn btn-quiet" href="#about">DISCOVER OUR STORY</a>
+          </div>
         </div>
-        <div class="ribbon-area" id="ribbonArea">
-          <span class="ribbon-invite">YOU ARE INVITED</span>
-          <h2>Be part of our grand opening</h2>
-          <div class="ribbon-stage" id="ribbonStage"><div class="ribbon-piece ribbon-left"></div><div class="ribbon-piece ribbon-right"></div><span>GRAND OPENING</span></div>
-          <button class="ribbon-btn" id="cutBtn">✂ CUT THE RIBBON</button>
-          <p class="ribbon-note" id="ribbonNote">Celebrate this special beginning with us.</p>
+        <div class="hero-footer">
+          <span>EST. 2027 • NIZAMABAD</span
+          ><a href="#shop">SCROLL TO DISCOVER ↓</a
+          ><span>ASSOCIATED WITH AWPL</span>
         </div>
-        <div class="hero-actions"><a class="btn btn-gold" href="#shop">EXPLORE THE CATALOGUE <span>↗</span></a><a class="btn btn-quiet" href="#about">DISCOVER OUR STORY</a></div>
+      </section>
+
+      <section class="trust-strip">
+        <span>🌿 PRODUCT DISCOVERY</span><i>✦</i
+        ><span>🛍️ WHATSAPP ORDERING</span><i>✦</i><span>📦 NEARBY SHIPPING</span
+        ><i>✦</i><span>💬 PERSONAL ASSISTANCE</span>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-head shop-head">
+          <div>
+            <span class="eyebrow-dark">THE SHIVA PARVATHI COLLECTION</span>
+            <h2>Find your <em>everyday essentials.</em></h2>
+            <p>
+              Browse the product list, search by name or product code, and send
+              your selection to us on WhatsApp.
+            </p>
+          </div>
+          <div class="catalogue-count">
+            <strong id="totalProducts">530</strong><span>LISTED PRODUCTS</span>
+          </div>
+        </div>
+
+        <div class="shop-toolbar">
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="productSearch"
+              type="search"
+              placeholder="Search products or product code..."
+              autocomplete="off"
+            /><kbd>SEARCH</kbd></label
+          >
+          <label class="sort-box"
+            ><span>Sort by</span
+            ><select id="sortSelect">
+              <option value="featured">Featured order</option>
+              <option value="name-asc">Name: A to Z</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select></label
+          >
+        </div>
+
+        <div class="category-area" id="categories">
+          <div class="category-topline">
+            <span>SHOP BY CATEGORY</span
+            ><span id="categoryCount">15 COLLECTIONS</span>
+          </div>
+          <div class="category-chips" id="categoryChips"></div>
+        </div>
+
+        <div class="results-line">
+          <p id="resultsLabel">Showing all products</p>
+          <button id="clearFilters" class="clear-btn">CLEAR FILTERS ×</button>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>⌕</span>
+          <h3>No matching products</h3>
+          <p>Try a different product name, code or category.</p>
+          <button id="resetSearch">Show all products</button>
+        </div>
+        <div class="load-more-wrap">
+          <button class="load-more" id="loadMore">
+            LOAD MORE PRODUCTS <span>↓</span>
+          </button>
+          <p id="pageStatus"></p>
+        </div>
+        <p class="price-note">
+          Prices are displayed using the DP column from the supplied product
+          list. SP and RSP are shown as their original reference values. Product
+          availability and final order details are confirmed on WhatsApp.
+        </p>
+      </section>
+
+      <!-- <section class="service-band">
+        <div>
+          <span class="service-icon">01</span>
+          <h3>Browse with ease</h3>
+          <p>Search a broad catalogue across 15 product sections.</p>
+        </div>
+        <div>
+          <span class="service-icon">02</span>
+          <h3>Build your bag</h3>
+          <p>
+            Add multiple products and review your selection before ordering.
+          </p>
+        </div>
+        <div>
+          <span class="service-icon">03</span>
+          <h3>Order personally</h3>
+          <p>Send your product list to our WhatsApp for confirmation.</p>
+        </div>
+      </section> -->
+
+      <section class="story-section" id="about">
+        <div class="story-art">
+          <div class="story-ring ring-a"></div>
+          <div class="story-ring ring-b"></div>
+          <div class="story-monogram">SP</div>
+          <span>SHIVA PARVATHI • EST. 2027</span>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow-dark"
+            >A PERSONAL BUSINESS. A SERVICE-FIRST APPROACH.</span
+          >
+          <h2>Wellness shopping,<br /><em>made more personal.</em></h2>
+          <p>
+            Shiva Parvathi Ayurveda Centre is an independent online business
+            based in Nizamabad, Telangana, associated with AWPL (Asclepius
+            Wellness Pvt. Ltd.).
+          </p>
+          <p>
+            Our focus is to make product discovery simple, share catalogue
+            information and help customers place enquiries and orders with
+            personal assistance.
+          </p>
+          <div class="owner-sign">
+            <span class="owner-initials">SD</span
+            ><span
+              ><small>PROPRIETOR</small><strong>Shivarth Dronachary</strong
+              ><em>Independent Business Owner</em></span
+            >
+          </div>
+          <a class="underlined-link" href="#contact"
+            >CONNECT WITH OUR CENTRE ↗</a
+          >
+        </div>
+      </section>
+
+      <section class="experiences-section" id="experiences">
+        <div class="section-head">
+          <span class="eyebrow-dark">REAL PEOPLE • SHARED EXPERIENCES</span>
+          <h2>Customer <em>experiences.</em></h2>
+          <p>
+            Listen to customers share their personal product and service
+            experiences.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/experience-poster-01.jpg"
+            >
+              <source src="images/customer-story-01.mp4" type="video/mp4" />
+            </video>
+            <h3>Customer Story</h3>
+            <p>A personal customer experience.</p>
+          </article>
+
+          <article class="experience-card">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/experience-poster-02.jpg"
+            >
+              <source src="images/customer-story-02.mp4" type="video/mp4" />
+            </video>
+            <h3>Product Experience</h3>
+            <p>Hear directly from a customer.</p>
+          </article>
+
+          <article class="experience-card">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/experience-poster-03.jpg"
+            >
+              <source src="images/customer-story-03.mp4" type="video/mp4" />
+            </video>
+            <h3>Service Experience</h3>
+            <p>Stories about customer support and service.</p>
+          </article>
+        </div>
+
+        <p class="experience-disclaimer">
+          Testimonials reflect individual experiences. Videos are published with permission.
+        </p>
+
+      </section>
+
+<!-- TRUST & MEDIA SECTION -->
+<section class="trust-media-section">
+
+  <div class="trust-media-heading">
+    <span class="eyebrow-dark">CONNECT • WATCH • EXPLORE</span>
+    <h2>Discover our <em>digital presence.</em></h2>
+    <p>Explore our YouTube channel, watch the anthem and visit our website.</p>
+  </div>
+
+  <div class="media-grid">
+
+    <!-- YOUTUBE CHANNEL -->
+    <article class="media-card">
+      <div class="media-icon">▶</div>
+      <span class="media-label">OUR YOUTUBE CHANNEL</span>
+      <h3>AWPL Telugu</h3>
+      <p>Explore videos, product knowledge, learning and updates.</p>
+      <a href="https://www.youtube.com/@AWPLTelugu27"
+         target="_blank" rel="noopener noreferrer"
+         class="media-button">
+        VISIT YOUTUBE CHANNEL ↗
+      </a>
+    </article>
+
+    <!-- ANTHEM SONG -->
+    <article class="media-card anthem-card">
+      <span class="media-label">OUR ANTHEM • THEME SONG</span>
+      <h3>Feel the Inspiration</h3>
+
+      <div class="anthem-video">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/loC8EpA18cc"
+          title="AWPL Anthem Theme Song"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
       </div>
-      <div class="hero-footer"><span>EST. 2027 • NIZAMABAD</span><a href="#shop">SCROLL TO DISCOVER ↓</a><span>ASSOCIATED WITH AWPL</span></div>
+
+      <p>Watch the anthem and experience the spirit behind the journey.</p>
+      <a href="https://youtu.be/loC8EpA18cc"
+         target="_blank" rel="noopener noreferrer"
+         class="media-text-link">
+        WATCH ON YOUTUBE ↗
+      </a>
+    </article>
+
+    <!-- WEBSITE -->
+    <article class="media-card">
+      <div class="media-icon">✦</div>
+      <span class="media-label">VISIT OUR WEBSITE</span>
+      <h3>Shiva Parvathi Ayurveda Centre</h3>
+      <p>Explore our product catalogue and connect with our centre.</p>
+      <a href="https://shiva0909122.github.io/awpl-shiva-parvathi/"
+         target="_blank" rel="noopener noreferrer"
+         class="media-button">
+        EXPLORE WEBSITE ↗
+      </a>
+    </article>
+
+  </div>
+</section>
+
+      <!-- <section class="association-section">
+        <div class="association-copy">
+          <span class="eyebrow">OUR BUSINESS ASSOCIATION</span>
+          <h2>Associated with <em>AWPL</em></h2>
+          <p>
+            Explore products associated with Asclepius Wellness through our
+            independent business. 
+          </p>
+        </div>
+        <div class="awpl-seal">
+          <div>AWPL</div>
+          <small>ASCLEPIUS WELLNESS</small>
+        </div>
+      </section> -->
+
+      <section class="contact-section" id="contact">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-dark">WE'RE HERE TO HELP</span>
+            <h2>Let's make your next step <em>simple.</em></h2>
+            <p>
+              Contact us for product availability, order confirmation and nearby
+              shipping details.
+            </p>
+          </div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label">CONTACT DETAILS</span>
+            <div class="contact-row">
+              <span>OWNER</span><strong>Shivarth Dronachary</strong>
+            </div>
+            <div class="contact-row">
+              <span>PHONE / WHATSAPP</span><strong>+91 79815 02710</strong>
+            </div>
+            <div class="contact-row">
+              <span>LOCATION</span
+              ><strong>CBN Colony, Nizamabad, Telangana - 503001</strong>
+            </div>
+            <div class="contact-row">
+              <span>FSSAI REGISTRATION</span><strong>236260XXXX1447</strong>
+            </div>
+            <div class="contact-row">
+              <span>UPI ID</span><strong>7981502710-2@ybl</strong>
+            </div>
+            <a
+              class="btn btn-green full-btn"
+              href="https://wa.me/917981502710"
+              target="_blank"
+              rel="noopener noreferrer"
+              >CHAT ON WHATSAPP ↗</a
+            >
+          </div>
+          <div class="contact-note">
+            <span class="eyebrow">PERSONAL ASSISTANCE</span>
+            <h3>One message can get things moving.</h3>
+            <p>
+              Send us your product selection. We will help confirm availability,
+              the final amount and delivery options before payment.
+            </p>
+            <div class="gold-rule"></div>
+            <span class="signature">Thank you for choosing our centre.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">SP</span
+          ><span class="brand-copy"
+            ><strong>SHIVA PARVATHI</strong><small>AYURVEDA CENTRE</small></span
+          ></a
+        >
+        <p>
+          An independent business associated with AWPL. Based in Nizamabad,
+          Telangana.
+        </p>
+        <div class="footer-nav">
+          <a href="#shop">Shop</a><a href="#about">Our Story</a
+          ><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="copyright"></span
+        ><span>MADE FOR A MORE PERSONAL SHOPPING EXPERIENCE</span>
+      </div>
+      <p class="legal-note">
+        Shiva Parvathi Ayurveda Centre is an independent business and is not the
+        official website of AWPL. Product names and trademarks belong to their
+        respective owners. Product information is for general reference only and
+        is not medical advice. Consult a qualified healthcare professional for
+        health concerns. Prices and availability should be reconfirmed before
+        ordering.
+      </p>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside
+      class="cart-drawer"
+      id="cartDrawer"
+      aria-label="Shopping cart"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow-dark">YOUR SELECTION</span>
+          <h2>Your shopping bag</h2>
+        </div>
+        <button id="closeCart" class="close-btn" aria-label="Close cart">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty">
+        <span>◇</span>
+        <h3>Your bag is waiting</h3>
+        <p>Add a few products to get started.</p>
+        <button id="continueShopping">CONTINUE SHOPPING</button>
+      </div>
+      <div class="cart-summary" id="cartSummary">
+        <div class="subtotal-row">
+          <span>Product subtotal (DP)</span
+          ><strong id="cartSubtotal">₹0</strong>
+        </div>
+        <p>Shipping and final availability will be confirmed on WhatsApp.</p>
+        <div class="upi-box">
+          <span>PAYMENT UPI ID</span
+          ><strong id="upiIdText">7981502710-2@ybl</strong
+          ><button id="copyUpi">COPY UPI ID</button>
+        </div>
+        <button id="checkoutWhatsApp" class="btn btn-green full-btn">
+          CHECKOUT ON WHATSAPP ↗</button
+        ><button id="payUpi" class="btn btn-outline full-btn">
+          OPEN UPI APP</button
+        ><small
+          >Confirm the order and delivery charges with us before making payment.
+          UPI payments are not automatically verified by this website.</small
+        >
+      </div>
+    </aside>
+
+    <!-- PRODUCT QUICK VIEW -->
+    <div class="modal-backdrop" id="productModalBackdrop"></div>
+    <section
+      class="product-modal"
+      id="productModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Product details"
+    >
+      <button
+        class="close-btn modal-close"
+        id="closeProductModal"
+        aria-label="Close product details"
+      >
+        ×
+      </button>
+      <div id="productModalContent"></div>
     </section>
 
-    <section class="trust-strip"><span>🌿 PRODUCT DISCOVERY</span><i>✦</i><span>🛍️ WHATSAPP ORDERING</span><i>✦</i><span>📦 NEARBY SHIPPING</span><i>✦</i><span>💬 PERSONAL ASSISTANCE</span></section>
-
-    <section class="shop-section" id="shop">
-      <div class="section-head shop-head">
-        <div><span class="eyebrow-dark">THE SHIVA PARVATHI COLLECTION</span><h2>Find your <em>everyday essentials.</em></h2><p>Browse the product list, search by name or product code, and send your selection to us on WhatsApp.</p></div>
-        <div class="catalogue-count"><strong id="totalProducts">530</strong><span>LISTED PRODUCTS</span></div>
+    <!-- QUICK HELP CHATBOT -->
+    <button
+      class="chat-launcher"
+      id="chatLauncher"
+      aria-label="Open quick help assistant"
+    >
+      <span>✦</span><b>ASK SP</b>
+    </button>
+    <section
+      class="chat-widget"
+      id="chatWidget"
+      aria-label="Quick help assistant"
+      aria-hidden="true"
+    >
+      <div class="chat-head">
+        <div class="chat-avatar">SP</div>
+        <div>
+          <strong>SP Quick Help</strong
+          ><small><i></i> Instant store assistance</small>
+        </div>
+        <button id="closeChat" aria-label="Close assistant">×</button>
       </div>
-
-      <div class="shop-toolbar">
-        <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search products or product code..." autocomplete="off"><kbd>SEARCH</kbd></label>
-        <label class="sort-box"><span>Sort by</span><select id="sortSelect"><option value="featured">Featured order</option><option value="name-asc">Name: A to Z</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option></select></label>
+      <div class="chat-messages" id="chatMessages">
+        <div class="bot-message">
+          Welcome! I'm the Shiva Parvathi store assistant. Ask me about
+          ordering, payment, shipping, product prices or how to use the
+          catalogue.
+        </div>
       </div>
-
-      <div class="category-area" id="categories">
-        <div class="category-topline"><span>SHOP BY CATEGORY</span><span id="categoryCount">15 COLLECTIONS</span></div>
-        <div class="category-chips" id="categoryChips"></div>
+      <div class="quick-questions">
+        <button data-question="How do I place an order?">How to order?</button
+        ><button data-question="What is the UPI ID?">UPI details</button
+        ><button data-question="Do you deliver near Nizamabad?">Shipping</button
+        ><a
+          href="https://wa.me/917981502710"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Talk to our team ↗</a
+        >
       </div>
-
-      <div class="results-line"><p id="resultsLabel">Showing all products</p><button id="clearFilters" class="clear-btn">CLEAR FILTERS ×</button></div>
-      <div class="product-grid" id="productGrid" aria-live="polite"></div>
-      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No matching products</h3><p>Try a different product name, code or category.</p><button id="resetSearch">Show all products</button></div>
-      <div class="load-more-wrap"><button class="load-more" id="loadMore">LOAD MORE PRODUCTS <span>↓</span></button><p id="pageStatus"></p></div>
-      <p class="price-note">Prices are displayed using the DP column from the supplied product list. SP and RSP are shown as their original reference values. Product availability and final order details are confirmed on WhatsApp.</p>
+      <form class="chat-form" id="chatForm">
+        <input
+          id="chatInput"
+          type="text"
+          placeholder="Ask a quick question..."
+          autocomplete="off"
+          aria-label="Your question"
+        /><button aria-label="Send message">➤</button>
+      </form>
+      <p class="chat-footnote">
+        Quick FAQ assistant, not a medical or diagnostic service.
+      </p>
     </section>
 
-    <section class="service-band">
-      <div><span class="service-icon">01</span><h3>Browse with ease</h3><p>Search a broad catalogue across 15 product sections.</p></div>
-      <div><span class="service-icon">02</span><h3>Build your bag</h3><p>Add multiple products and review your selection before ordering.</p></div>
-      <div><span class="service-icon">03</span><h3>Order personally</h3><p>Send your product list to our WhatsApp for confirmation.</p></div>
-    </section>
-
-    <section class="story-section" id="about">
-      <div class="story-art"><div class="story-ring ring-a"></div><div class="story-ring ring-b"></div><div class="story-monogram">SP</div><span>SHIVA PARVATHI • EST. 2027</span></div>
-      <div class="story-copy"><span class="eyebrow-dark">A PERSONAL BUSINESS. A SERVICE-FIRST APPROACH.</span><h2>Wellness shopping,<br><em>made more personal.</em></h2><p>Shiva Parvathi Ayurveda Centre is an independent online business based in Nizamabad, Telangana, associated with AWPL (Asclepius Wellness Pvt. Ltd.).</p><p>Our focus is to make product discovery simple, share catalogue information and help customers place enquiries and orders with personal assistance.</p><div class="owner-sign"><span class="owner-initials">SD</span><span><small>PROPRIETOR</small><strong>Shivarth Dronachary</strong><em>Independent Business Owner</em></span></div><a class="underlined-link" href="#contact">CONNECT WITH OUR CENTRE ↗</a></div>
-    </section>
-
-    <section class="association-section"><div class="association-copy"><span class="eyebrow">OUR BUSINESS ASSOCIATION</span><h2>Associated with <em>AWPL</em></h2><p>Explore products associated with Asclepius Wellness through our independent business. This website is not the official AWPL website.</p></div><div class="awpl-seal"><div>AWPL</div><small>ASCLEPIUS WELLNESS</small></div></section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-head"><div><span class="eyebrow-dark">WE'RE HERE TO HELP</span><h2>Let's make your next step <em>simple.</em></h2><p>Contact us for product availability, order confirmation and nearby shipping details.</p></div></div>
-      <div class="contact-grid">
-        <div class="contact-card"><span class="contact-label">CONTACT DETAILS</span><div class="contact-row"><span>OWNER</span><strong>Shivarth Dronachary</strong></div><div class="contact-row"><span>PHONE / WHATSAPP</span><strong>+91 79815 02710</strong></div><div class="contact-row"><span>LOCATION</span><strong>CBN Colony, Nizamabad, Telangana - 503001</strong></div><div class="contact-row"><span>FSSAI REGISTRATION</span><strong>23626026001447</strong></div><div class="contact-row"><span>UPI ID</span><strong>7981502710-2@ybl</strong></div><a class="btn btn-green full-btn" href="https://wa.me/917981502710" target="_blank" rel="noopener noreferrer">CHAT ON WHATSAPP ↗</a></div>
-        <div class="contact-note"><span class="eyebrow">PERSONAL ASSISTANCE</span><h3>One message can get things moving.</h3><p>Send us your product selection. We will help confirm availability, the final amount and delivery options before payment.</p><div class="gold-rule"></div><span class="signature">Thank you for choosing our centre.</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="footer-main"><a class="brand" href="#home"><span class="brand-mark">SP</span><span class="brand-copy"><strong>SHIVA PARVATHI</strong><small>AYURVEDA CENTRE</small></span></a><p>An independent business associated with AWPL. Based in Nizamabad, Telangana.</p><div class="footer-nav"><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div></div><div class="footer-bottom"><span id="copyright"></span><span>MADE FOR A MORE PERSONAL SHOPPING EXPERIENCE</span></div><p class="legal-note">Shiva Parvathi Ayurveda Centre is an independent business and is not the official website of AWPL. Product names and trademarks belong to their respective owners. Product information is for general reference only and is not medical advice. Consult a qualified healthcare professional for health concerns. Prices and availability should be reconfirmed before ordering.</p></footer>
-
-  <!-- CART DRAWER -->
-  <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
-    <div class="drawer-head"><div><span class="eyebrow-dark">YOUR SELECTION</span><h2>Your shopping bag</h2></div><button id="closeCart" class="close-btn" aria-label="Close cart">×</button></div>
-    <div class="cart-items" id="cartItems"></div>
-    <div class="cart-empty" id="cartEmpty"><span>◇</span><h3>Your bag is waiting</h3><p>Add a few products to get started.</p><button id="continueShopping">CONTINUE SHOPPING</button></div>
-    <div class="cart-summary" id="cartSummary"><div class="subtotal-row"><span>Product subtotal (DP)</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and final availability will be confirmed on WhatsApp.</p><div class="upi-box"><span>PAYMENT UPI ID</span><strong id="upiIdText">7981502710-2@ybl</strong><button id="copyUpi">COPY UPI ID</button></div><button id="checkoutWhatsApp" class="btn btn-green full-btn">CHECKOUT ON WHATSAPP ↗</button><button id="payUpi" class="btn btn-outline full-btn">OPEN UPI APP</button><small>Confirm the order and delivery charges with us before making payment. UPI payments are not automatically verified by this website.</small></div>
-  </aside>
-
-  <!-- PRODUCT QUICK VIEW -->
-  <div class="modal-backdrop" id="productModalBackdrop"></div>
-  <section class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
-    <button class="close-btn modal-close" id="closeProductModal" aria-label="Close product details">×</button>
-    <div id="productModalContent"></div>
-  </section>
-
-  <!-- QUICK HELP CHATBOT -->
-  <button class="chat-launcher" id="chatLauncher" aria-label="Open quick help assistant"><span>✦</span><b>ASK SP</b></button>
-  <section class="chat-widget" id="chatWidget" aria-label="Quick help assistant" aria-hidden="true">
-    <div class="chat-head"><div class="chat-avatar">SP</div><div><strong>SP Quick Help</strong><small><i></i> Instant store assistance</small></div><button id="closeChat" aria-label="Close assistant">×</button></div>
-    <div class="chat-messages" id="chatMessages"><div class="bot-message">Welcome! I'm the Shiva Parvathi store assistant. Ask me about ordering, payment, shipping, product prices or how to use the catalogue.</div></div>
-    <div class="quick-questions"><button data-question="How do I place an order?">How to order?</button><button data-question="What is the UPI ID?">UPI details</button><button data-question="Do you deliver near Nizamabad?">Shipping</button><a href="https://wa.me/917981502710" target="_blank" rel="noopener noreferrer">Talk to our team ↗</a></div>
-    <form class="chat-form" id="chatForm"><input id="chatInput" type="text" placeholder="Ask a quick question..." autocomplete="off" aria-label="Your question"><button aria-label="Send message">➤</button></form>
-    <p class="chat-footnote">Quick FAQ assistant, not a medical or diagnostic service.</p>
-  </section>
-
-  <script src="products.js"></script>
-  <script src="script.js"></script>
-</body>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>

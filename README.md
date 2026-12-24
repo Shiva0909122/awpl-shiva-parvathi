@@ -56,4 +56,3 @@ The on-page assistant answers a small set of common questions about catalogue se
 - FSSAI: 23626026001447
 - Association: independent business associated with AWPL
 
-No GST number is displayed. This is an independent-business website, not the official AWPL website.
