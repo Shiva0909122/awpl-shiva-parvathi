@@ -1,215 +1,212 @@
- // {
-  //   id: "apparels-207",
-  //   category: "Apparels",
-  //   code: "207",
-  //   name: "ASCLEPIUS T SHIRT (S)",
-  //   dp: 1828,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 7,
-  //   image: "images/apparels-207.jpg",
-  // },
-  // {
-  //   id: "apparels-208",
-  //   category: "Apparels",
-  //   code: "208",
-  //   name: "ASCLEPIUS T SHIRT (M)",
-  //   dp: 1828,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-208.jpg",
-  // },
-  // {
-  //   id: "apparels-209",
-  //   category: "Apparels",
-  //   code: "209",
-  //   name: "ASCLEPIUS T SHIRT (L)",
-  //   dp: 1828,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-209.jpg",
-  // },
-  // {
-  //   id: "apparels-210",
-  //   category: "Apparels",
-  //   code: "210",
-  //   name: "ASCLEPIUS T SHIRT (XL)",
-  //   dp: 1828,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-210.jpg",
-  // },
-  // {
-  //   id: "apparels-211",
-  //   category: "Apparels",
-  //   code: "211",
-  //   name: "ASCLEPIUS T SHIRT (XXL)",
-  //   dp: 1828,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-211.jpg",
-  // },
-  // {
-  //   id: "apparels-519",
-  //   category: "Apparels",
-  //   code: "519",
-  //   name: "ASCLEPIUS WOMEN SAREE CRAPE",
-  //   dp: 1499,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-519.jpg",
-  // },
-  // {
-  //   id: "apparels-520",
-  //   category: "Apparels",
-  //   code: "520",
-  //   name: "ASCLEPIUS WOMEN SUITS",
-  //   dp: 1499,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-520.jpg",
-  // },
-  // {
-  //   id: "apparels-521",
-  //   category: "Apparels",
-  //   code: "521",
-  //   name: "ASCLEPIUS TIE -BLACK",
-  //   dp: 399,
-  //   sp: 1.0,
-  //   description: 1.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-521.jpg",
-  // },
-  // {
-  //   id: "apparels-522",
-  //   category: "Apparels",
-  //   code: "522",
-  //   name: "ASCLEPIUS TIE -PURPLE",
-  //   dp: 399,
-  //   sp: 1.0,
-  //   description: 1.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-522.jpg",
-  // },
-  // {
-  //   id: "apparels-523",
-  //   category: "Apparels",
-  //   code: "523",
-  //   name: "ASCLEPIUS TIE -NAVY BLUE",
-  //   dp: 399,
-  //   sp: 1.0,
-  //   description: 1.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-523.jpg",
-  // },
-  // {
-  //   id: "apparels-524",
-  //   category: "Apparels",
-  //   code: "524",
-  //   name: "ASCLEPIUS TIE -GREY",
-  //   dp: 399,
-  //   sp: 1.0,
-  //   description: 1.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-524.jpg",
-  // },
-  // {
-  //   id: "apparels-525",
-  //   category: "Apparels",
-  //   code: "525",
-  //   name: "ASCLEPIUS TIE -MEHRON",
-  //   dp: 399,
-  //   sp: 1.0,
-  //   description: 1.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-525.jpg",
-  // },
-  // {
-  //   id: "apparels-672",
-  //   category: "Apparels",
-  //   code: "672",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (XS)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-672.jpg",
-  // },
-  // {
-  //   id: "apparels-673",
-  //   category: "Apparels",
-  //   code: "673",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (S)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-673.jpg",
-  // },
-  // {
-  //   id: "apparels-674",
-  //   category: "Apparels",
-  //   code: "674",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (M)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-674.jpg",
-  // },
-  // {
-  //   id: "apparels-675",
-  //   category: "Apparels",
-  //   code: "675",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (L)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-675.jpg",
-  // },
-  // {
-  //   id: "apparels-676",
-  //   category: "Apparels",
-  //   code: "676",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (XL)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-676.jpg",
-  // },
-  // {
-  //   id: "apparels-677",
-  //   category: "Apparels",
-  //   code: "677",
-  //   name: "ASCLEPIUS WOMEN T- SHIRT (XXL)",
-  //   dp: 1640,
-  //   sp: 4.0,
-  //   description: 4.0,
-  //   sourcePage: 8,
-  //   image: "images/apparels-677.jpg",
-  // },
-  // {
-  //   id: "others-301",
-  //   category: "Others",
-  //   code: "301",
-  //   name: "BACK PACK",
-  //   dp: 1199,
-  //   sp: 3.0,
-  //   description: 3.0,
-  //   sourcePage: 8,
-  //   image: "images/others-301.jpg",
-  // },
-
-
-
+// {
+//   id: "apparels-207",
+//   category: "Apparels",
+//   code: "207",
+//   name: "ASCLEPIUS T SHIRT (S)",
+//   dp: 1828,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 7,
+//   image: "images/apparels-207.jpg",
+// },
+// {
+//   id: "apparels-208",
+//   category: "Apparels",
+//   code: "208",
+//   name: "ASCLEPIUS T SHIRT (M)",
+//   dp: 1828,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-208.jpg",
+// },
+// {
+//   id: "apparels-209",
+//   category: "Apparels",
+//   code: "209",
+//   name: "ASCLEPIUS T SHIRT (L)",
+//   dp: 1828,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-209.jpg",
+// },
+// {
+//   id: "apparels-210",
+//   category: "Apparels",
+//   code: "210",
+//   name: "ASCLEPIUS T SHIRT (XL)",
+//   dp: 1828,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-210.jpg",
+// },
+// {
+//   id: "apparels-211",
+//   category: "Apparels",
+//   code: "211",
+//   name: "ASCLEPIUS T SHIRT (XXL)",
+//   dp: 1828,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-211.jpg",
+// },
+// {
+//   id: "apparels-519",
+//   category: "Apparels",
+//   code: "519",
+//   name: "ASCLEPIUS WOMEN SAREE CRAPE",
+//   dp: 1499,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-519.jpg",
+// },
+// {
+//   id: "apparels-520",
+//   category: "Apparels",
+//   code: "520",
+//   name: "ASCLEPIUS WOMEN SUITS",
+//   dp: 1499,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-520.jpg",
+// },
+// {
+//   id: "apparels-521",
+//   category: "Apparels",
+//   code: "521",
+//   name: "ASCLEPIUS TIE -BLACK",
+//   dp: 399,
+//   sp: 1.0,
+//   description: 1.0,
+//   sourcePage: 8,
+//   image: "images/apparels-521.jpg",
+// },
+// {
+//   id: "apparels-522",
+//   category: "Apparels",
+//   code: "522",
+//   name: "ASCLEPIUS TIE -PURPLE",
+//   dp: 399,
+//   sp: 1.0,
+//   description: 1.0,
+//   sourcePage: 8,
+//   image: "images/apparels-522.jpg",
+// },
+// {
+//   id: "apparels-523",
+//   category: "Apparels",
+//   code: "523",
+//   name: "ASCLEPIUS TIE -NAVY BLUE",
+//   dp: 399,
+//   sp: 1.0,
+//   description: 1.0,
+//   sourcePage: 8,
+//   image: "images/apparels-523.jpg",
+// },
+// {
+//   id: "apparels-524",
+//   category: "Apparels",
+//   code: "524",
+//   name: "ASCLEPIUS TIE -GREY",
+//   dp: 399,
+//   sp: 1.0,
+//   description: 1.0,
+//   sourcePage: 8,
+//   image: "images/apparels-524.jpg",
+// },
+// {
+//   id: "apparels-525",
+//   category: "Apparels",
+//   code: "525",
+//   name: "ASCLEPIUS TIE -MEHRON",
+//   dp: 399,
+//   sp: 1.0,
+//   description: 1.0,
+//   sourcePage: 8,
+//   image: "images/apparels-525.jpg",
+// },
+// {
+//   id: "apparels-672",
+//   category: "Apparels",
+//   code: "672",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (XS)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-672.jpg",
+// },
+// {
+//   id: "apparels-673",
+//   category: "Apparels",
+//   code: "673",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (S)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-673.jpg",
+// },
+// {
+//   id: "apparels-674",
+//   category: "Apparels",
+//   code: "674",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (M)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-674.jpg",
+// },
+// {
+//   id: "apparels-675",
+//   category: "Apparels",
+//   code: "675",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (L)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-675.jpg",
+// },
+// {
+//   id: "apparels-676",
+//   category: "Apparels",
+//   code: "676",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (XL)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-676.jpg",
+// },
+// {
+//   id: "apparels-677",
+//   category: "Apparels",
+//   code: "677",
+//   name: "ASCLEPIUS WOMEN T- SHIRT (XXL)",
+//   dp: 1640,
+//   sp: 4.0,
+//   description: 4.0,
+//   sourcePage: 8,
+//   image: "images/apparels-677.jpg",
+// },
+// {
+//   id: "others-301",
+//   category: "Others",
+//   code: "301",
+//   name: "BACK PACK",
+//   dp: 1199,
+//   sp: 3.0,
+//   description: 3.0,
+//   sourcePage: 8,
+//   image: "images/others-301.jpg",
+// },
 
 window.PRODUCTS = [
   {
@@ -1671,7 +1668,8 @@ window.PRODUCTS = [
     name: "POWER FLUSH TOILET CLEANER",
     dp: 125,
     sp: 0.25,
-    description: "1. It kills 99.99% of germs.2. It is 10 times more effective than others.",
+    description:
+      "1. It kills 99.99% of germs.2. It is 10 times more effective than others.",
     sourcePage: 5,
     image: "images/home-care-100.jpg",
   },
@@ -1682,7 +1680,8 @@ window.PRODUCTS = [
     name: "BATHVEDA GLYCERIN NATURAL OIL BAR",
     dp: 216,
     sp: 0.25,
-    description: "1. It is an antiseptic and natural deodorant. 2. It has wheat germ oil enriched with Vitamin E which helps to maintain skin moisture.",
+    description:
+      "1. It is an antiseptic and natural deodorant. 2. It has wheat germ oil enriched with Vitamin E which helps to maintain skin moisture.",
     sourcePage: 5,
     image: "images/home-care-103.jpg",
   },
@@ -1693,7 +1692,8 @@ window.PRODUCTS = [
     name: "BATHVEDA BEAUTY CREAM BAR",
     dp: 216,
     sp: 0.25,
-    description: "1. It is an antiseptic and natural deodorant. 2. It has wheat germ oil enriched with Vitamin E.",
+    description:
+      "1. It is an antiseptic and natural deodorant. 2. It has wheat germ oil enriched with Vitamin E.",
     sourcePage: 5,
     image: "images/home-care-104.jpg",
   },
@@ -1704,7 +1704,8 @@ window.PRODUCTS = [
     name: "BATHVEDA GOAT MILK BAR",
     dp: 384,
     sp: 0.5,
-    description: "1. It is softer than most commercially made harsh soaps and provides moisture to the skin. 2. It removes the natural moisture and oiliness from your skin",
+    description:
+      "1. It is softer than most commercially made harsh soaps and provides moisture to the skin. 2. It removes the natural moisture and oiliness from your skin",
     sourcePage: 5,
     image: "images/home-care-105.jpg",
   },
@@ -1715,7 +1716,8 @@ window.PRODUCTS = [
     name: "TOSHINE WINTERLIQUID WASH",
     dp: 266,
     sp: 0.5,
-    description: "1. It dissolves immediately in water. 2. It easily removes stubborn stains on the clothes.",
+    description:
+      "1. It dissolves immediately in water. 2. It easily removes stubborn stains on the clothes.",
     sourcePage: 5,
     image: "images/home-care-106.jpg",
   },
@@ -1726,7 +1728,8 @@ window.PRODUCTS = [
     name: "TOSHINE DETERGENT POWDER",
     dp: 198,
     sp: 0.25,
-    description: "1. It dissolves immediately in water. 2. It is suitable for all types of clothes.",
+    description:
+      "1. It dissolves immediately in water. 2. It is suitable for all types of clothes.",
     sourcePage: 5,
     image: "images/home-care-107.jpg",
   },
@@ -1737,7 +1740,8 @@ window.PRODUCTS = [
     name: "EASY SWEEP SURFACE CLEANER",
     dp: 133,
     sp: 0.25,
-    description: "1. It kills 99.9% of germs. 2. It helps in removing stubborn surface stains easily.",
+    description:
+      "1. It kills 99.9% of germs. 2. It helps in removing stubborn surface stains easily.",
     sourcePage: 5,
     image: "images/home-care-108.jpg",
   },
@@ -1748,7 +1752,8 @@ window.PRODUCTS = [
     name: "BATHVEDA NEEM TULSI BAR",
     dp: 216,
     sp: 0.25,
-    description: "1.Helps to remove irritation and pimples on the skin. 2. Helps to maintain skin moisture. <br> 1. చర్మంపై చికాకు మరియు మొటిమలను తొలగించడానికి సహాయపడుతుంది. 2. చర్మపు తేమను నిలుపుకోవడానికి సహాయపడుతుంది.",
+    description:
+      "1.Helps to remove irritation and pimples on the skin. 2. Helps to maintain skin moisture. <br> 1. చర్మంపై చికాకు మరియు మొటిమలను తొలగించడానికి సహాయపడుతుంది. 2. చర్మపు తేమను నిలుపుకోవడానికి సహాయపడుతుంది.",
     sourcePage: 5,
     image: "images/home-care-110.jpg",
   },
@@ -1759,7 +1764,8 @@ window.PRODUCTS = [
     name: "TOSHINE  LIQUID WASH",
     dp: 271,
     sp: 0.25,
-    description: "1. It dissolves immediately in water. 2. It easily removes stubborn stains on the clothes.",
+    description:
+      "1. It dissolves immediately in water. 2. It easily removes stubborn stains on the clothes.",
     sourcePage: 5,
     image: "images/home-care-141.jpg",
   },
@@ -1770,7 +1776,8 @@ window.PRODUCTS = [
     name: "TOSHINE DETERGENT BAR",
     dp: 120,
     sp: 0.2,
-    description: "1. It easily removes stubborn stains on the clothes. 2. It is suitable for all types of clothes.",
+    description:
+      "1. It easily removes stubborn stains on the clothes. 2. It is suitable for all types of clothes.",
     sourcePage: 5,
     image: "images/home-care-158.jpg",
   },
@@ -1781,7 +1788,8 @@ window.PRODUCTS = [
     name: "LIMFRESH DISH WASH BAR",
     dp: 129,
     sp: 0.2,
-    description: "1. It helps remove stubborn stains from utensils. 2. It helps remove oil from utensils.",
+    description:
+      "1. It helps remove stubborn stains from utensils. 2. It helps remove oil from utensils.",
     sourcePage: 5,
     image: "images/home-care-159.jpg",
   },
@@ -1792,18 +1800,20 @@ window.PRODUCTS = [
     name: "ROOM FRESHNER(MUSK)",
     dp: 325,
     sp: 0.75,
-    description: "1. It has long-lasting freshness. 2. It is helpful in making your room smell better.",
+    description:
+      "1. It has long-lasting freshness. 2. It is helpful in making your room smell better.",
     sourcePage: 5,
     image: "images/home-care-176.jpg",
   },
-   {
+  {
     id: "home-care-661",
     category: "Home Care",
     code: "661",
     name: "BATHVEDA FRESH LIME BAR",
     dp: 234,
     sp: 0.25,
-    description: "1. Helps to remove irritation and pimples on the skin. 2. Helps to maintain skin moisture.",
+    description:
+      "1. Helps to remove irritation and pimples on the skin. 2. Helps to maintain skin moisture.",
     sourcePage: 6,
     image: "images/home-care-661.jpg",
   },
@@ -1814,7 +1824,8 @@ window.PRODUCTS = [
     name: "BATHVEDA MYSORE SANDAL SOAP",
     dp: 261,
     sp: 0.25,
-    description: "1. It is an antiseptic and natural deodorant. It has wheat germ oil enriched with Vitamin E.",
+    description:
+      "1. It is an antiseptic and natural deodorant. It has wheat germ oil enriched with Vitamin E.",
     sourcePage: 6,
     image: "images/home-care-662.jpg",
   },
@@ -1825,11 +1836,12 @@ window.PRODUCTS = [
     name: "LIMFRESH LIQUID DISH WASH",
     dp: 133,
     sp: 0.25,
-    description: "1. It helps remove stubborn stains from utensils. 2. It helps remove oil from utensils.",
+    description:
+      "1. It helps remove stubborn stains from utensils. 2. It helps remove oil from utensils.",
     sourcePage: 6,
     image: "images/home-care-663.jpg",
   },
-  
+
   {
     id: "agriculture-products-126",
     category: "Agriculture Products",
@@ -1885,7 +1897,8 @@ window.PRODUCTS = [
     name: "DENTODOC CREAM",
     dp: 242,
     sp: 1.0,
-    description: "1. ఇది దంతాలు మరియు చిగుళ్ళను బలపరుస్తుంది. 2. ఇది దంతాలను తెల్లగా చేయడానికి సహాయపడుతుంది. 3. ఇది పంటి నొప్పి నుండి ఉపశమనం కలిగిస్తుంది. 4. ఇది క్రిములు, దంత క్షయం మరియు చీము గడ్డలతో పోరాడటానికి సహాయపడుతుంది.",
+    description:
+      "1. ఇది దంతాలు మరియు చిగుళ్ళను బలపరుస్తుంది. 2. ఇది దంతాలను తెల్లగా చేయడానికి సహాయపడుతుంది. 3. ఇది పంటి నొప్పి నుండి ఉపశమనం కలిగిస్తుంది. 4. ఇది క్రిములు, దంత క్షయం మరియు చీము గడ్డలతో పోరాడటానికి సహాయపడుతుంది.",
     sourcePage: 7,
     image: "images/oral-care-50.jpg",
   },
@@ -1914,14 +1927,15 @@ window.PRODUCTS = [
     sourcePage: 7,
     image: "images/veterinary-179.jpg",
   },
-   {
+  {
     id: "baby-care-321",
     category: "Baby Care",
     code: "321",
     name: "LITTLE PIE KIDS PROTEIN POWDER",
     dp: 1618,
     sp: 6.0,
-    description: "1. ప్రోటీన్, కాల్షియం మరియు అవసరమైన విటమిన్ల సమృద్ధ మిశ్రమంతో పిల్లలలో ఆరోగ్యకరమైన పెరుగుదల మరియు అభివృద్ధికి తోడ్పడుతుంది.2. విటమిన్లు ఎ, సి, డి మరియు జింక్‌తో రోగనిరోధక శక్తిని మరియు ఇన్ఫెక్షన్లకు నిరోధకతను పెంచుతుంది.3. కాల్షియం, విటమిన్ డి3 మరియు మెగ్నీషియం ద్వారా ఎముకలు మరియు దంతాలను బలంగా ఉంచుతుంది. <br> ఎలా ఉపయోగించాలి : 1. 7-9 సంవత్సరాల వారికి: 200 ml మీగడ తీసిన పాలు లేదా నీటిలో 1-2 లెవెల్ స్కూప్ (20 గ్రా) కలపండి.2. 10-12 సంవత్సరాల వారికి: 250 ml మీగడ తీసిన పాలు లేదా నీటిలో 2-3 లెవెల్ స్కూప్‌లు (30 గ్రా) కలపండి.3. చిక్కటి, చాక్లెట్ రుచిగల షేక్ తయారయ్యే వరకు బ్లెండ్ చేసి, వెంటనే తాగండి.4. దీనిని రోజుకు రెండుసార్లు లేదా మీ పోషకాహార నిపుణుడు సూచించినట్లుగా తీసుకోవాలని మేము సిఫార్సు చేస్తున్నాము.",
+    description:
+      "1. ప్రోటీన్, కాల్షియం మరియు అవసరమైన విటమిన్ల సమృద్ధ మిశ్రమంతో పిల్లలలో ఆరోగ్యకరమైన పెరుగుదల మరియు అభివృద్ధికి తోడ్పడుతుంది.2. విటమిన్లు ఎ, సి, డి మరియు జింక్‌తో రోగనిరోధక శక్తిని మరియు ఇన్ఫెక్షన్లకు నిరోధకతను పెంచుతుంది.3. కాల్షియం, విటమిన్ డి3 మరియు మెగ్నీషియం ద్వారా ఎముకలు మరియు దంతాలను బలంగా ఉంచుతుంది. <br> ఎలా ఉపయోగించాలి : 1. 7-9 సంవత్సరాల వారికి: 200 ml మీగడ తీసిన పాలు లేదా నీటిలో 1-2 లెవెల్ స్కూప్ (20 గ్రా) కలపండి.2. 10-12 సంవత్సరాల వారికి: 250 ml మీగడ తీసిన పాలు లేదా నీటిలో 2-3 లెవెల్ స్కూప్‌లు (30 గ్రా) కలపండి.3. చిక్కటి, చాక్లెట్ రుచిగల షేక్ తయారయ్యే వరకు బ్లెండ్ చేసి, వెంటనే తాగండి.4. దీనిని రోజుకు రెండుసార్లు లేదా మీ పోషకాహార నిపుణుడు సూచించినట్లుగా తీసుకోవాలని మేము సిఫార్సు చేస్తున్నాము.",
     sourcePage: 8,
     image: "images/baby-care-321.jpg",
   },
@@ -1932,7 +1946,8 @@ window.PRODUCTS = [
     name: "LITTLE PIE BABY SHAMPOO",
     dp: 111,
     sp: 0.2,
-    description: "1. సున్నితమైన శిశువు జుట్టు మరియు తల చర్మం కోసం రూపొందించబడిన తేలికపాటి, కన్నీళ్లు రాని ఫార్ములా 2. పోషణ మరియు మృదుత్వం కోసం కలబంద మరియు బాదం నూనెతో సమృద్ధమైనది 3.డి-పాంథెనాల్ మరియు నియాసినామైడ్ ప్రతి వెంట్రుకను తేమగా ఉంచి, రక్షించడంలో సహాయపడతాయి. 4. జుట్టును నునుపుగా, మృదువుగా మరియు చిక్కులు లేకుండా చేస్తుంది 5. చర్మవ్యాధి నిపుణులచే పరీక్షించబడింది మరియు శిశువులు, పసిపిల్లలపై రోజువారీ ఉపయోగం కోసం సురక్షితమైనది 6. పారాబెన్లు, ఆల్కహాల్ మరియు కఠినమైన రసాయనాలు లేనిది. <br> ఎలా ఉపయోగించాలి :1. కేవలం బాహ్య వినియోగానికి మాత్రమే 2. గోరువెచ్చని నీటితో బిడ్డ జుట్టు మరియు తల చర్మాన్ని తడపండి 3.కొద్దిగా షాంపూ తీసుకుని తల చర్మానికి సున్నితంగా మసాజ్ చేయండి.  4. నీటితో శుభ్రంగా కడగండి 5. మృదువైన, శుభ్రమైన మరియు ఆరోగ్యకరమైన జుట్టు కోసం క్రమం తప్పకుండా వాడండి", 
+    description:
+      "1. సున్నితమైన శిశువు జుట్టు మరియు తల చర్మం కోసం రూపొందించబడిన తేలికపాటి, కన్నీళ్లు రాని ఫార్ములా 2. పోషణ మరియు మృదుత్వం కోసం కలబంద మరియు బాదం నూనెతో సమృద్ధమైనది 3.డి-పాంథెనాల్ మరియు నియాసినామైడ్ ప్రతి వెంట్రుకను తేమగా ఉంచి, రక్షించడంలో సహాయపడతాయి. 4. జుట్టును నునుపుగా, మృదువుగా మరియు చిక్కులు లేకుండా చేస్తుంది 5. చర్మవ్యాధి నిపుణులచే పరీక్షించబడింది మరియు శిశువులు, పసిపిల్లలపై రోజువారీ ఉపయోగం కోసం సురక్షితమైనది 6. పారాబెన్లు, ఆల్కహాల్ మరియు కఠినమైన రసాయనాలు లేనిది. <br> ఎలా ఉపయోగించాలి :1. కేవలం బాహ్య వినియోగానికి మాత్రమే 2. గోరువెచ్చని నీటితో బిడ్డ జుట్టు మరియు తల చర్మాన్ని తడపండి 3.కొద్దిగా షాంపూ తీసుకుని తల చర్మానికి సున్నితంగా మసాజ్ చేయండి.  4. నీటితో శుభ్రంగా కడగండి 5. మృదువైన, శుభ్రమైన మరియు ఆరోగ్యకరమైన జుట్టు కోసం క్రమం తప్పకుండా వాడండి",
     sourcePage: 8,
     image: "images/baby-care-371.jpg",
   },
@@ -1943,7 +1958,8 @@ window.PRODUCTS = [
     name: "LITTLE PIE BABY LOTION",
     dp: 245,
     sp: 0.5,
-    description: "1. శిశువు యొక్క సున్నితమైన చర్మం కోసం ప్రత్యేకంగా రూపొందించబడింది  2. బాదం నూనె పోషణనిచ్చి మృదువుగా చేస్తుంది 3. నారింజ తొక్క పొడి చర్మాన్ని రక్షించి, తాజాగా ఉంచడంలో సహాయపడుతుంది 4. తేలికైన, ఉపశమనం కలిగించే మరియు తేమను అందించే ఫార్ములా 5. పొడిబారకుండా కాపాడుతుంది  6. సువాసన రహితం & pH సమతుల్యం  7. పారాబెన్ మరియు ఆల్కహాల్ రహితం – శిశువులకు సురక్షితం <br> ఎలా ఉపయోగించాలి :1. కేవలం బాహ్య వినియోగానికి మాత్రమే 2. మీ అరచేతిలో కొద్ది మొత్తంలో లోషన్ తీసుకోండి  3. శుభ్రమైన, పొడి చర్మంపై పూర్తిగా ఇంకే వరకు సున్నితంగా అప్లై చేసి మసాజ్ చేయండి.  4. చర్మాన్ని మృదువుగా, తేమగా ఉంచడానికి, ప్రతిరోజూ, ముఖ్యంగా స్నానం చేసిన తర్వాత వాడండి.",
+    description:
+      "1. శిశువు యొక్క సున్నితమైన చర్మం కోసం ప్రత్యేకంగా రూపొందించబడింది  2. బాదం నూనె పోషణనిచ్చి మృదువుగా చేస్తుంది 3. నారింజ తొక్క పొడి చర్మాన్ని రక్షించి, తాజాగా ఉంచడంలో సహాయపడుతుంది 4. తేలికైన, ఉపశమనం కలిగించే మరియు తేమను అందించే ఫార్ములా 5. పొడిబారకుండా కాపాడుతుంది  6. సువాసన రహితం & pH సమతుల్యం  7. పారాబెన్ మరియు ఆల్కహాల్ రహితం – శిశువులకు సురక్షితం <br> ఎలా ఉపయోగించాలి :1. కేవలం బాహ్య వినియోగానికి మాత్రమే 2. మీ అరచేతిలో కొద్ది మొత్తంలో లోషన్ తీసుకోండి  3. శుభ్రమైన, పొడి చర్మంపై పూర్తిగా ఇంకే వరకు సున్నితంగా అప్లై చేసి మసాజ్ చేయండి.  4. చర్మాన్ని మృదువుగా, తేమగా ఉంచడానికి, ప్రతిరోజూ, ముఖ్యంగా స్నానం చేసిన తర్వాత వాడండి.",
     sourcePage: 9,
     image: "images/baby-care-375.jpg",
   },
@@ -1954,7 +1970,8 @@ window.PRODUCTS = [
     name: "LITTLE PIE SOOTHING BABY GENTLE SOAP",
     dp: 258,
     sp: 0.2,
-    description: "1. సహజ తేమ సమతుల్యతను కాపాడుతూ చర్మాన్ని సున్నితంగా శుభ్రపరుస్తుంది. 2. కలబంద సారంతో సమృద్ధిగా ఉండటం వల్ల, ఇది చర్మాన్ని ఉపశమనం చేసి, తేమగా తుంది. 3. స్వీట్ ఆల్మండ్ ఆయిల్ చర్మానికి లోతైన పోషణను అందించి, దానిని మృదువుగా మరియు సున్నితంగా చేస్తుంది. 4. విటమిన్ ఇ యాంటీఆక్సిడెంట్‌గా పనిచేస్తూ, చర్మాన్ని డిబారడం మరియు దెబ్బతినడం నుండి కాపాడటానికి సహాయపడుతుంది. 5. సున్నితమైన చర్మానికి అనువైనది, అందువల్ల రోజువారీ వాడకానికి ఇది చాలా మంచిది. 6. చర్మాన్ని తాజాగా, మృదువుగా మరియు తేలికపాటి సువాసనతో ఉంచుతుంది. ",
+    description:
+      "1. సహజ తేమ సమతుల్యతను కాపాడుతూ చర్మాన్ని సున్నితంగా శుభ్రపరుస్తుంది. 2. కలబంద సారంతో సమృద్ధిగా ఉండటం వల్ల, ఇది చర్మాన్ని ఉపశమనం చేసి, తేమగా తుంది. 3. స్వీట్ ఆల్మండ్ ఆయిల్ చర్మానికి లోతైన పోషణను అందించి, దానిని మృదువుగా మరియు సున్నితంగా చేస్తుంది. 4. విటమిన్ ఇ యాంటీఆక్సిడెంట్‌గా పనిచేస్తూ, చర్మాన్ని డిబారడం మరియు దెబ్బతినడం నుండి కాపాడటానికి సహాయపడుతుంది. 5. సున్నితమైన చర్మానికి అనువైనది, అందువల్ల రోజువారీ వాడకానికి ఇది చాలా మంచిది. 6. చర్మాన్ని తాజాగా, మృదువుగా మరియు తేలికపాటి సువాసనతో ఉంచుతుంది. ",
     sourcePage: 9,
     image: "images/baby-care-478.jpg",
   },
@@ -2603,7 +2620,8 @@ window.PRODUCTS = [
     name: "ORELLA PERFUME",
     dp: 1073,
     sp: 3.0,
-    description: "Ethyl Alcohol, Perfume, Aqua, Diethylphthalate, Propylene Glycol, Isopropyl Myristate, PEG-40 (Hydrogenated Castor Oil), Alcohol (95% v/v) Content: 80.0% w/w denatured with 1% Diethyl Phthalate.",
+    description:
+      "Ethyl Alcohol, Perfume, Aqua, Diethylphthalate, Propylene Glycol, Isopropyl Myristate, PEG-40 (Hydrogenated Castor Oil), Alcohol (95% v/v) Content: 80.0% w/w denatured with 1% Diethyl Phthalate.",
     sourcePage: 11,
     image: "images/sniss-fragrances-276.jpg",
   },
@@ -2614,7 +2632,8 @@ window.PRODUCTS = [
     name: "NEBEL PERFUME",
     dp: 1073,
     sp: 3.0,
-    description: "Ethyl Alcohol, Perfume, Aqua, Diethylphthalate, Propylene Glycol, Isopropyl Myristate, PEG-40 (Hydrogenated Castor Oil), Alcohol (95% v/v) Content: 80.0% w/w denatured with 1% Diethyl Phthalate.",
+    description:
+      "Ethyl Alcohol, Perfume, Aqua, Diethylphthalate, Propylene Glycol, Isopropyl Myristate, PEG-40 (Hydrogenated Castor Oil), Alcohol (95% v/v) Content: 80.0% w/w denatured with 1% Diethyl Phthalate.",
     sourcePage: 11,
     image: "images/sniss-fragrances-277.jpg",
   },
@@ -2625,7 +2644,8 @@ window.PRODUCTS = [
     name: "SNISS REVOQUE",
     dp: 406,
     sp: 1.0,
-    description:"Ethyl Alcohol Denatured with 1% DEP, Isopropyl Myristate, Propylene Glycol, BHT, Fragrance, Propellant.",
+    description:
+      "Ethyl Alcohol Denatured with 1% DEP, Isopropyl Myristate, Propylene Glycol, BHT, Fragrance, Propellant.",
     sourcePage: 11,
     image: "images/sniss-fragrances-302.jpg",
   },
@@ -2636,7 +2656,8 @@ window.PRODUCTS = [
     name: "SNISS LONDON XI",
     dp: 406,
     sp: 1.0,
-    description: "Ethyl Alcohol Denatured with 1% DEP, Isopropyl Myristate, Propylene Glycol, BHT, Fragrance, Propellant.",
+    description:
+      "Ethyl Alcohol Denatured with 1% DEP, Isopropyl Myristate, Propylene Glycol, BHT, Fragrance, Propellant.",
     sourcePage: 11,
     image: "images/sniss-fragrances-303.jpg",
   },
@@ -5056,7 +5077,24 @@ window.PRODUCTS = [
     name: "SHIITAKE SHAKE (RABDI FALOODA)",
     dp: 678,
     sp: 2.0,
-    description: 2.0,
+
+    description: `
+SHIITAKE SHAKE (RABDI FALOODA)
+
+A unique and delicious nutritional shake that blends the rich, traditional taste of Rabdi Falooda with the goodness of Shiitake mushrooms. This easy-to-prepare beverage offers everyday nourishment and supports general wellness as part of a balanced lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports heart health.
+<br>• Supports normal immune function.
+<br>• Supports digestive wellness.
+<br>• Complements a healthy weight-management routine.
+
+<br><strong>HOW TO USE</strong>
+<br>• Shake the product well before use.
+<br>• Mix 1 teaspoon (15 mg, as stated in the supplied product information) with 150–180 ml of milk.
+<br>• Stir until the powder dissolves completely.
+<br>• Consume once or twice daily, or follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 21,
     image: "images/wellroot-203.jpg",
   },
@@ -5064,10 +5102,28 @@ window.PRODUCTS = [
     id: "wellroot-222",
     category: "Wellroot",
     code: "222",
-    name: "MORIDOC CAPSULE-NT",
-    dp: 984,
-    sp: 6.0,
-    description: 6.0,
+    name: "CUCRIDOC DROP",
+    dp: 983,
+    sp: 3.0,
+
+    description: `
+CURCIDOC DROP
+
+A turmeric-extract-based liquid supplement containing curcumin. It is formulated for convenient daily use and provides antioxidant support as part of a balanced wellness routine.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides antioxidant support.
+<br>• Supports normal immune function.
+<br>• Supports joint health and flexibility.
+<br>• Supports healthy liver function.
+<br>• Supports cardiovascular wellness.
+<br>• Helps protect cells against oxidative stress.
+
+<br><strong>HOW TO USE</strong>
+<br>• Add 2–3 drops to 200 ml of water.
+<br>• Mix well until evenly dispersed.
+<br>• Consume immediately or follow the advice of your nutritionist or healthcare professional.
+`,
     sourcePage: 21,
     image: "images/wellroot-222.jpg",
   },
@@ -5078,7 +5134,25 @@ window.PRODUCTS = [
     name: "VITAMIN B12 TABLET",
     dp: 476,
     sp: 3.0,
-    description: 3.0,
+
+    description: `
+VITAMIN B12 TABLET
+
+A convenient nutritional supplement providing Vitamin B12, an essential nutrient involved in energy metabolism, normal nerve function and healthy red blood cell formation. It can help support daily nutritional requirements.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports healthy red blood cell formation.
+<br>• Supports normal nerve function and brain health.
+<br>• Helps maintain normal energy metabolism.
+<br>• Supports bone health.
+<br>• Contributes to normal nutrient metabolism.
+<br>• Supports cardiovascular wellness.
+<br>• Helps address inadequate Vitamin B12 intake.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 21,
     image: "images/wellroot-243.jpg",
   },
@@ -5089,7 +5163,24 @@ window.PRODUCTS = [
     name: "VITAMIN D2 TABLET",
     dp: 617,
     sp: 4.0,
-    description: 4.0,
+
+    description: `
+VITAMIN D2 TABLET
+
+A vegetarian Vitamin D2 supplement providing 15 mcg of stabilized ergocalciferol per tablet, according to the supplied product information. Vitamin D supports calcium and phosphorus absorption and contributes to maintaining healthy bones, muscles and normal immune function.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports normal immune function.
+<br>• Helps maintain healthy bones and bone density.
+<br>• Supports calcium and phosphorus absorption.
+<br>• Contributes to normal muscle function.
+<br>• Supports general physical wellness.
+<br>• Contributes to normal overall health.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 21,
     image: "images/wellroot-244.jpg",
   },
@@ -5097,35 +5188,60 @@ window.PRODUCTS = [
     id: "wellroot-246",
     category: "Wellroot",
     code: "246",
-    name: "WOMEN WELLNESS TABLET",
+
+    description: `
+WOMEN WELLNESS TABLET
+
+A daily multivitamin and multimineral supplement formulated to support women's nutritional needs. Its stated ingredients include iron, folic acid, calcium and plant-based Vitamin D2. It is designed to complement a balanced diet and everyday wellness routine.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports women's nutritional wellness.
+<br>• Supports bone strength with calcium and Vitamin D.
+<br>• Supports healthy red blood cell formation with iron and folic acid.
+<br>• Helps meet everyday nutritional requirements.
+<br>• Supports normal immune function.
+<br>• Contributes to energy metabolism and general vitality.
+<br>• Supports overall well-being.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     dp: 1075,
     sp: 7.0,
     description: 7.0,
     sourcePage: 21,
     image: "images/wellroot-246.jpg",
   },
-   {
+  {
     id: "wellroot-304",
     category: "Wellroot",
     code: "304",
-    name: "CURCIDOC DROP",
-    dp: 983,
-    sp: 3.0,
-    description: 3.0,
-    sourcePage: 22,
-    image: "images/wellroot-304.jpg",
-  },
-  {
-    id: "wellroot-305",
-    category: "Wellroot",
-    code: "305",
     name: "CURCIDOC TABLET",
     dp: 1639,
     sp: 6.0,
-    description: 6.0,
+
+    description: `
+CURCIDOC TABLET
+
+A convenient turmeric-extract supplement formulated with curcumin. It provides antioxidant support and is designed to complement daily nutritional and wellness routines.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides antioxidant support.
+<br>• Supports joint comfort and mobility.
+<br>• Supports normal immune function.
+<br>• Supports healthy liver function.
+<br>• Contributes to cardiovascular wellness.
+<br>• Helps protect cells against oxidative stress.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 22,
-    image: "images/wellroot-305.jpg",
+    image: "images/wellroot-304.jpg",
   },
+
   {
     id: "wellroot-307",
     category: "Wellroot",
@@ -5133,7 +5249,24 @@ window.PRODUCTS = [
     name: "COW C DOC TABLET",
     dp: 1353,
     sp: 6.0,
-    description: 6.0,
+
+    description: `
+COW C DOC TABLET
+
+Wellroot Cow C Doc Tablet combines cow colostrum and calcium, according to the supplied product information. It is formulated to complement daily nutritional intake and support general immune and bone wellness.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides nutritional support from cow colostrum, including naturally occurring antibodies such as IgG.
+<br>• Supports normal immune function.
+<br>• Supports bone health through calcium.
+<br>• Provides nutritional support for gut wellness.
+<br>• Contributes to normal muscle function.
+<br>• Supports general vitality and well-being.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet daily after a meal.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 22,
     image: "images/wellroot-307.jpg",
   },
@@ -5144,7 +5277,25 @@ window.PRODUCTS = [
     name: "MASSDOC POWDER",
     dp: 4982,
     sp: 20.0,
-    description: 20.0,
+
+    description: `
+MASSDOC POWDER
+
+A nutrient-dense nutritional shake formulated with proteins, complex carbohydrates, healthy fats, prebiotics, vitamins and minerals. It is designed to supplement everyday calorie and nutrient intake and support an active lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides a combination of proteins, carbohydrates and fats.
+<br>• Helps supplement daily calorie intake.
+<br>• Provides essential vitamins and minerals.
+<br>• Supports nutritional needs during an active lifestyle.
+<br>• Helps complement dietary intake for muscle recovery and physical activity.
+
+<br><strong>HOW TO USE</strong>
+<br>• Add 1 level scoop (30 g) to 200–250 ml of cold skimmed milk or water.
+<br>• Blend until smooth and thick.
+<br>• Consume immediately after preparation.
+<br>• The supplied product information recommends twice-daily use or as advised by a nutritionist or healthcare professional.
+`,
     sourcePage: 22,
     image: "images/wellroot-308.jpg",
   },
@@ -5155,7 +5306,25 @@ window.PRODUCTS = [
     name: "FENNELDOC DROP",
     dp: 314,
     sp: 1.0,
-    description: 1.0,
+
+    description: `
+FENNELDOC DROP
+
+A digestive-support liquid supplement made with fennel extract. Fennel is traditionally used to support digestive comfort and is included in this formulation as part of an everyday digestive wellness routine.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports digestive wellness.
+<br>• Helps support digestive comfort.
+<br>• Traditionally used to ease gas and bloating.
+<br>• Contains fennel extract traditionally associated with stomach comfort.
+<br>• Supports normal bowel function.
+<br>• Complements a healthy digestive routine.
+
+<br><strong>HOW TO USE</strong>
+<br>• Take 2 ml directly or dilute in a glass of water.
+<br>• The supplied product information recommends twice-daily use.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`,
     sourcePage: 22,
     image: "images/wellroot-309.jpg",
   },
@@ -5166,7 +5335,26 @@ window.PRODUCTS = [
     name: "FITDOC POWDER",
     dp: 559,
     sp: 2.0,
-    description: 2.0,
+    
+description: `
+FITDOC POWDER
+
+A plant-based digestive and metabolic wellness blend formulated with 13 botanical extracts, including ginger, green tea, ashwagandha, cumin, arjuna, cinnamon and hing. With lemon and vanilla notes, it is designed to complement digestive wellness and a balanced lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports digestive comfort.
+<br>• Helps manage occasional gas and bloating.
+<br>• Complements healthy weight-management habits.
+<br>• Supports normal energy metabolism.
+<br>• Provides plant-based ingredients with antioxidant properties.
+<br>• Supports general cardiovascular and immune wellness.
+
+<br><strong>HOW TO USE</strong>
+<br>• Take a 2 g serving directly or mix with a glass of water.
+<br>• The supplied product information recommends two to three servings daily.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-310.jpg",
   },
@@ -5177,7 +5365,27 @@ window.PRODUCTS = [
     name: "DIGIDOC POWDER",
     dp: 298,
     sp: 1.0,
-    description: 1.0,
+    
+description: `
+DIGIDOC POWDER
+
+An Ayurvedic digestive wellness supplement formulated to support normal digestion, gut function and nutrient absorption. It is designed to complement a balanced diet and healthy daily routine.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports healthy digestion.
+<br>• Helps support digestive comfort.
+<br>• Supports normal nutrient absorption.
+<br>• Helps maintain regular bowel function.
+<br>• Supports overall gut wellness.
+<br>• Complements normal metabolic function.
+
+<br><strong>HOW TO USE</strong>
+<br>• Take 1 level scoop (3 g) directly or dilute in a glass of water.
+<br>• Consume within one month of opening the lid.
+<br>• Do not exceed the recommended daily usage.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-311.jpg",
   },
@@ -5188,7 +5396,24 @@ window.PRODUCTS = [
     name: "GILOY TABLET",
     dp: 303,
     sp: 1.0,
-    description: 1.0,
+    
+description: `
+GILOY TABLET
+
+An Ayurvedic herbal supplement formulated with Giloy (Tinospora cordifolia), a plant traditionally used in Ayurveda. It is designed to complement everyday nutritional and wellness routines.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports normal immune function.
+<br>• Provides plant-based ingredients traditionally used in Ayurveda.
+<br>• Supports general wellness and vitality.
+<br>• Contains Giloy, traditionally associated with digestive and metabolic wellness.
+<br>• Complements a balanced lifestyle.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-312.jpg",
   },
@@ -5199,7 +5424,24 @@ window.PRODUCTS = [
     name: "ASHWAGANDHA TABLET",
     dp: 1311,
     sp: 5.0,
-    description: 5.0,
+    
+description: `
+ASHWAGANDHA TABLET
+
+A herbal wellness supplement formulated with Ashwagandha, an ingredient traditionally used in Ayurveda. It is designed to complement daily wellness routines and support general vitality.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Traditionally used to support stress management.
+<br>• Supports general energy and vitality.
+<br>• Complements physical stamina and strength.
+<br>• Supports mental wellness and focus.
+<br>• Contains an Ayurvedic herb traditionally known for its adaptogenic properties.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet daily after a meal.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-314.jpg",
   },
@@ -5210,7 +5452,24 @@ window.PRODUCTS = [
     name: "GINSENG TABLET",
     dp: 1265,
     sp: 5.0,
-    description: 5.0,
+    
+description: `
+WELLROOT GINSENG TABLET
+
+A herbal wellness supplement formulated with Panax ginseng, traditionally used to support energy, vitality and mental focus. It is designed for people looking to complement an active lifestyle. Pack size: 60 tablets.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Supports general energy and vitality.
+<br>• Traditionally used to support physical stamina.
+<br>• Supports mental focus and concentration.
+<br>• Complements everyday wellness routines.
+<br>• Contains Panax ginseng, traditionally associated with vitality and resilience.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet daily after a meal.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-315.jpg",
   },
@@ -5221,7 +5480,24 @@ window.PRODUCTS = [
     name: "TESTOFAST TABLET",
     dp: 2727,
     sp: 12.0,
-    description: 12.0,
+    
+description: `
+WELLROOT TESTOFAST TABLET
+
+A men's herbal wellness supplement formulated with a blend of ginseng, Safed Musli, ashwagandha, gokshura and saffron, according to the supplied product information. It is designed to complement nutritional needs and an active lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Contains herbs traditionally used in men's wellness formulations.
+<br>• Supports general vitality and stamina.
+<br>• Complements physical activity and an active lifestyle.
+<br>• Supports everyday energy and well-being.
+<br>• Provides a combination of traditional herbal ingredients.
+
+<br><strong>HOW TO USE</strong>
+<br>• The supplied product information recommends one tablet twice daily after meals.
+<br>• Follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-316.jpg",
   },
@@ -5232,7 +5508,27 @@ window.PRODUCTS = [
     name: "WAKECHA LEMON LIME",
     dp: 559,
     sp: 2.0,
-    description: 2.0,
+    
+description: `
+WAKECHA LEMON LIME
+
+A refreshing instant beverage mix made with orange pekoe tea extract and natural caffeine, according to the supplied product information. With a lemon-lime flavour, it offers a convenient beverage option for people looking for refreshment and alertness during the day.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides a refreshing lemon-lime beverage.
+<br>• Contains tea extract and natural caffeine.
+<br>• Offers a low-calorie beverage option, as described in the product information.
+<br>• Supports alertness through its caffeine content.
+<br>• Provides antioxidant compounds from tea extract.
+<br>• Can be enjoyed as a refreshing drink during the day.
+
+<br><strong>HOW TO USE</strong>
+<br>• Mix 1–2 g of Wakecha Lemon Lime in 100 ml of hot water.
+<br>• Stir well and consume immediately.
+<br>• The supplied product information recommends two to three servings daily.
+<br>• Consider total daily caffeine intake and follow the product label or advice of a qualified healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-318.jpg",
   },
@@ -5243,7 +5539,28 @@ window.PRODUCTS = [
     name: "ACTIVE FIBER COMPLEX",
     dp: 2490,
     sp: 9.0,
-    description: 9.0,
+    
+description: `
+ACTIVE FIBER COMPLEX
+
+Healthy digestion starts with a healthy gut. Active Fiber Complex by Asclepius Wellness combines dietary fiber with Ayurvedic botanicals to support digestive health, bowel regularity, gut balance and overall wellness. It helps supplement daily fiber intake and complements a balanced, fiber-rich diet.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Helps support digestive health.
+<br>• Aids in maintaining regular bowel movements.
+<br>• Supports digestive balance and gut wellness.
+<br>• Contains natural prebiotic ingredients such as inulin and fennel.
+<br>• Provides dietary fiber (12% RDA per serving, as stated in the product information).
+<br>• Complements weight-management and calorie-conscious dietary routines.
+<br>• Helps increase daily dietary fiber intake.
+
+<br><strong>HOW TO USE</strong>
+<br>• Add 6 g of Active Fiber Complex to 250 ml of water or your favourite drink.
+<br>• Mix thoroughly before consumption.
+<br>• The supplied product information recommends two to three servings daily, or as advised by your nutritionist or healthcare professional.
+<br>• Maintain adequate hydration throughout the day. Follow the product label for recommended fluid intake.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-320.jpg",
   },
@@ -5254,7 +5571,27 @@ window.PRODUCTS = [
     name: "PROTEINDOC POWDER",
     dp: 1432,
     sp: 5.0,
-    description: 5.0,
+    
+description: `
+PROTEINDOC POWDER
+
+Proteindoc Powder is a nutritional supplement designed to complement your daily protein intake. Formulated with a protein blend that includes soy protein and milk protein isolate, along with selected minerals, vitamins and carbohydrates, it supports nutritional needs associated with muscle maintenance, recovery and an active lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides protein from soy and milk protein isolate.
+<br>• Supports muscle maintenance and recovery when combined with regular physical activity.
+<br>• Provides calcium, magnesium and phosphorus to support normal bone function.
+<br>• Contains B-complex vitamins that contribute to normal energy metabolism.
+<br>• Complements daily nutritional requirements.
+<br>• Supports an active and fitness-focused lifestyle.
+
+<br><strong>HOW TO USE</strong>
+<br>• Add 1 level scoop (30 g) to 200–250 ml of milk or water.
+<br>• Blend thoroughly until a smooth shake is formed.
+<br>• Consume immediately after preparation.
+<br>• The supplied product information recommends consuming twice daily, or as advised by your nutritionist or dietitian.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-322.jpg",
   },
@@ -5276,7 +5613,26 @@ window.PRODUCTS = [
     name: "NONIDOC JUICE",
     dp: 1149,
     sp: 6.0,
-    description: 6.0,
+    
+description: `
+WELLROOT NONIDOC JUICE
+
+Wellroot Nonidoc Juice is a natural wellness drink made from noni fruit. Noni is traditionally used in wellness practices and contains naturally occurring plant compounds with antioxidant properties. This convenient juice can complement everyday nutrition and a balanced lifestyle.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Provides naturally occurring antioxidant compounds.
+<br>• Complements everyday nutritional intake.
+<br>• Supports general wellness and vitality.
+<br>• Noni fruit is traditionally used in wellness routines.
+<br>• Supports a balanced and varied dietary routine.
+<br>• Provides a convenient fruit-based wellness drink.
+
+<br><strong>HOW TO USE</strong>
+<br>• Take 20 ml of Nonidoc Juice directly or dilute it in a glass of water.
+<br>• The supplied product information recommends twice-daily use.
+<br>• Follow the product label or advice of your nutritionist or healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-489.jpg",
   },
@@ -5287,7 +5643,27 @@ window.PRODUCTS = [
     name: "BERRYDOC JUICE",
     dp: 2742,
     sp: 11.0,
-    description: 11.0,
+    
+description: `
+BERRYDOC JUICE
+
+Berrydoc Juice combines the goodness of selected Ayurvedic ingredients and fruit extracts in a herbal wellness drink. Its ingredient blend includes Amla, Elderberry, Sea Buckthorn, Aloe Vera, Acai Berry, Blueberry, Goji Berry, Grape Seed, Green Tea, Pomegranate, Noni and Mangosteen. These ingredients provide a variety of naturally occurring plant nutrients and antioxidant compounds to complement everyday nutrition.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Contains fruit and botanical ingredients with naturally occurring antioxidant compounds.
+<br>• Includes Amla, Elderberry and Sea Buckthorn, known for their Vitamin C content.
+<br>• Contains Aloe Vera and Amla, traditionally used in digestive wellness routines.
+<br>• Includes Acai Berry, Blueberry and Goji Berry, which provide plant-based nutrients.
+<br>• Contains Grape Seed, Green Tea and Pomegranate extracts.
+<br>• Provides a blend of botanical ingredients to complement a balanced wellness routine.
+
+<br><strong>HOW TO USE</strong>
+<br>• Shake well before use.
+<br>• Take 25 ml of Berrydoc Juice directly or dilute it in a glass of water.
+<br>• The supplied product information recommends twice-daily use.
+<br>• Follow the product label or advice of your nutritionist or healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-490.jpg",
   },
@@ -5298,7 +5674,26 @@ window.PRODUCTS = [
     name: "SEABUCKDOC JUICE",
     dp: 1254,
     sp: 7.0,
-    description: 7.0,
+    
+description: `
+SEABUCKDOC JUICE
+
+Seabuckdoc Juice is a refreshing wellness drink crafted with nutrient-rich Sea Buckthorn. According to the supplied product information, it contains Omega 3, 6, 7 and 9 fatty acids, along with Vitamins C and E. Its botanical formulation is designed to complement everyday nutrition and support general wellness.
+
+<br><strong>KEY BENEFITS</strong>
+<br>• Contains Sea Buckthorn and Amla, which provide naturally occurring Vitamin C.
+<br>• Provides Vitamin E and plant-based antioxidant compounds.
+<br>• Contains Omega 3, 6, 7 and 9 fatty acids, as stated in the product information.
+<br>• Supports nutritional intake for skin and general wellness.
+<br>• Includes botanical ingredients such as Ashwagandha and Safed Musali.
+<br>• Complements a balanced diet and healthy lifestyle.
+
+<br><strong>HOW TO USE</strong>
+<br>• Take 20 ml directly or mix with a glass of water.
+<br>• The supplied product information recommends twice-daily use.
+<br>• Follow the product label or advice of your nutritionist or healthcare professional.
+`
+,
     sourcePage: 22,
     image: "images/wellroot-491.jpg",
   },
@@ -5401,8 +5796,7 @@ window.PRODUCTS = [
     sourcePage: 22,
     image: "images/wellroot-500.jpg",
   },
-  
-  
+
   {
     id: "wellroot-503",
     category: "Wellroot",
@@ -5535,7 +5929,7 @@ window.PRODUCTS = [
     sourcePage: 23,
     image: "images/wellroot-518.jpg",
   },
-  
+
   {
     id: "wellroot-519",
     category: "Wellroot",
@@ -5547,7 +5941,7 @@ window.PRODUCTS = [
     sourcePage: 23,
     image: "images/wellroot-519.jpg",
   },
-  
+
   {
     id: "wellroot-520",
     category: "Wellroot",
@@ -5558,8 +5952,7 @@ window.PRODUCTS = [
     description: 11.0,
     sourcePage: 23,
     image: "images/wellroot-520.jpg",
-  }
-  ,
+  },
   {
     id: "wellroot-521",
     category: "Wellroot",
@@ -5571,7 +5964,7 @@ window.PRODUCTS = [
     sourcePage: 23,
     image: "images/wellroot-521.jpg",
   },
-  
+
   {
     id: "wellroot-522",
     category: "Wellroot",
@@ -5582,5 +5975,5 @@ window.PRODUCTS = [
     description: 11.0,
     sourcePage: 23,
     image: "images/wellroot-522.jpg",
-  }
+  },
 ];
